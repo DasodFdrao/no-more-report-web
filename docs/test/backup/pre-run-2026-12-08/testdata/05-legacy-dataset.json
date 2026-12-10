@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 0,
+  "defaultYear": 2026,
+  "years": [
+    2026
+  ],
+  "items": [
+    {
+      "id": "kr-l01",
+      "year": 2026,
+      "name": "旧版-超范围进度KR",
+      "area": "事业",
+      "goalId": "",
+      "goalName": "",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 150,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-l02",
+      "year": 2026,
+      "name": "旧版-负进度KR",
+      "area": "新领域",
+      "goalId": "",
+      "goalName": "",
+      "krNo": "KR2",
+      "status": "未开始",
+      "progress": -20,
+      "monthlyReview": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-l01",
+      "no": "T-001",
+      "title": "【旧项目】旧版标题带项目前缀",
+      "project": "",
+      "projectCode": "bxg",
+      "krId": "kr-l01",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "t-l02",
+      "no": "T-002",
+      "title": "旧版-无清单字段任务",
+      "project": "",
+      "projectCode": "",
+      "krId": "kr-l02",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": ""
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r-l01",
+      "year": 2026,
+      "month": 1,
+      "krId": "kr-l01",
+      "goal": "旧目标",
+      "result": "旧结果",
+      "analysis": "旧分析"
+    }
+  ]
+}

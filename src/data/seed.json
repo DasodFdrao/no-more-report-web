@@ -1,0 +1,3347 @@
+{
+  "schemaVersion": 1,
+  "defaultYear": 2026,
+  "years": [
+    2026,
+    2027
+  ],
+  "areas": [
+    {
+      "id": "area-work",
+      "name": "事业",
+      "icon": "mdi-briefcase-outline",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "area-health",
+      "name": "健康",
+      "icon": "mdi-heart-pulse",
+      "color": "#059669"
+    },
+    {
+      "id": "area-parenting",
+      "name": "育儿",
+      "icon": "mdi-baby-carriage",
+      "color": "#ea580c"
+    },
+    {
+      "id": "area-life",
+      "name": "生活",
+      "icon": "mdi-home-outline",
+      "color": "#db2777"
+    }
+  ],
+  "items": [
+    {
+      "id": "RUljrKT9Wulfg0D5pAH6YG",
+      "year": 2026,
+      "name": "学区调查",
+      "area": "育儿",
+      "goalId": "O-E1",
+      "goalName": "确定稳稳的学区方案",
+      "krNo": "KR1",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": false
+    },
+    {
+      "id": "xjRhn8e1C28mRZKkLTZYTG",
+      "year": 2026,
+      "name": "买房决定",
+      "area": "育儿",
+      "goalId": "O-E1",
+      "goalName": "确定稳稳的学区方案",
+      "krNo": "KR2",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": false
+    },
+    {
+      "id": "3reZXjEsOBL0hBPtT2ZORz",
+      "year": 2026,
+      "name": "稳稳作息规律",
+      "area": "育儿",
+      "goalId": "O-E2",
+      "goalName": "养成稳稳的良好作息习惯",
+      "krNo": "KR1",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": false
+    },
+    {
+      "id": "hzYdWpzLx0tnwfl2ay5tBu",
+      "year": 2026,
+      "name": "稳稳饮食不需要额外做饭",
+      "area": "育儿",
+      "goalId": "O-E2",
+      "goalName": "养成稳稳的良好作息习惯",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 30,
+      "monthlyReview": false
+    },
+    {
+      "id": "KCIVI6AOF5EzioklLd1JvK",
+      "year": 2026,
+      "name": "稳稳花销统计（从胚胎形成开始）",
+      "area": "育儿",
+      "goalId": "O-E3",
+      "goalName": "统计稳稳花销",
+      "krNo": "KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "JtEyP5YZxCX2ih5KQxsnum",
+      "year": 2026,
+      "name": "体重 70kg",
+      "area": "健康",
+      "goalId": "O-H1",
+      "goalName": "减重减脂",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 60,
+      "monthlyReview": false
+    },
+    {
+      "id": "55gNchoIRnhFJjSCNFKkgz",
+      "year": 2026,
+      "name": "体脂率 35%",
+      "area": "健康",
+      "goalId": "O-H1",
+      "goalName": "减重减脂",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 55,
+      "monthlyReview": false
+    },
+    {
+      "id": "nP49iccf8z3pbct62bG7gp",
+      "year": 2026,
+      "name": "睡眠平均7小时",
+      "area": "健康",
+      "goalId": "O-H2",
+      "goalName": "肠胃健康",
+      "krNo": "KR1",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": false
+    },
+    {
+      "id": "hrTMoJXGIWagL1qxF2KaEy",
+      "year": 2026,
+      "name": "不使用开塞露",
+      "area": "健康",
+      "goalId": "O-H2",
+      "goalName": "肠胃健康",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 75,
+      "monthlyReview": false
+    },
+    {
+      "id": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "year": 2026,
+      "name": "达喜·硫糖铝不超过80片·袋",
+      "area": "健康",
+      "goalId": "O-H2",
+      "goalName": "肠胃健康",
+      "krNo": "KR3",
+      "status": "进行中",
+      "progress": 75,
+      "monthlyReview": false
+    },
+    {
+      "id": "46kmXUzty1sPKCJ31mKeRv",
+      "year": 2026,
+      "name": "全口蛀牙修补",
+      "area": "健康",
+      "goalId": "O-H3",
+      "goalName": "口腔健康",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 80,
+      "monthlyReview": false
+    },
+    {
+      "id": "tjtprM3Y8RlUEKvhV6eg2J",
+      "year": 2026,
+      "name": "金属镶嵌牙处理",
+      "area": "健康",
+      "goalId": "O-H3",
+      "goalName": "口腔健康",
+      "krNo": "KR2",
+      "status": "已取消",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "mVtZEwWAQd1yEaSQ7a438K",
+      "year": 2026,
+      "name": "请教练评估体态恢复情况",
+      "area": "健康",
+      "goalId": "O-H4",
+      "goalName": "颈肩腰腿健康",
+      "krNo": "KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "MoZhIanVZonthIMH2gjzX8",
+      "year": 2026,
+      "name": "焦虑次数<12次",
+      "area": "健康",
+      "goalId": "O-H5",
+      "goalName": "心理健康",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 75,
+      "monthlyReview": false
+    },
+    {
+      "id": "YgsVWWoaR186pe9oBd6MqC",
+      "year": 2026,
+      "name": "解决洗衣机地漏问题",
+      "area": "生活",
+      "goalId": "O-L1",
+      "goalName": "家务",
+      "krNo": "KR1",
+      "status": "已完成",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "8LAAz3wsADlBlybrQ5tTjV",
+      "year": 2026,
+      "name": "兴趣控制在两项以内（画画，游戏）",
+      "area": "生活",
+      "goalId": "O-L2",
+      "goalName": "兴趣",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 75,
+      "monthlyReview": false
+    },
+    {
+      "id": "HaxveMGIIKFhLSVPOirAPV",
+      "year": 2026,
+      "name": "考下日语翻译证",
+      "area": "生活",
+      "goalId": "O-L2",
+      "goalName": "兴趣",
+      "krNo": "KR2",
+      "status": "已取消",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "QHuBUypXpMY7ISsaFohtB4",
+      "year": 2026,
+      "name": "画画课上完23节",
+      "area": "生活",
+      "goalId": "O-L2",
+      "goalName": "兴趣",
+      "krNo": "KR3",
+      "status": "进行中",
+      "progress": 48,
+      "monthlyReview": false
+    },
+    {
+      "id": "4JAzbdZcR4oi0zPCBgLKFN",
+      "year": 2026,
+      "name": "画12幅画",
+      "area": "生活",
+      "goalId": "O-L2",
+      "goalName": "兴趣",
+      "krNo": "KR4",
+      "status": "已取消",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "29mJwRY6HiFVPmRyHILGbu",
+      "year": 2026,
+      "name": "发布3个APP",
+      "area": "事业",
+      "goalId": "O-W1",
+      "goalName": "软件 APP 开发",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 30,
+      "monthlyReview": false
+    },
+    {
+      "id": "KM6zurCibB2hG9IKn0DvaB",
+      "year": 2026,
+      "name": "考下教师资格证",
+      "area": "事业",
+      "goalId": "O-W2",
+      "goalName": "前景扩展",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 50,
+      "monthlyReview": false
+    },
+    {
+      "id": "P4OCUo17p43Hq0guTEKm0C",
+      "year": 2026,
+      "name": "能带EJU数学课",
+      "area": "事业",
+      "goalId": "O-W2",
+      "goalName": "前景扩展",
+      "krNo": "KR2",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": false
+    },
+    {
+      "id": "01HqsGfcOtQglNUki7Ikk7",
+      "year": 2026,
+      "name": "准备10篇公众号文章并开设公众号",
+      "area": "事业",
+      "goalId": "O-W3",
+      "goalName": "社区经营",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 10,
+      "monthlyReview": false
+    },
+    {
+      "id": "hna9RoKxsg3u5Ik5PTRzrM",
+      "year": 2026,
+      "name": "小红书每周至少一篇",
+      "area": "事业",
+      "goalId": "O-W3",
+      "goalName": "社区经营",
+      "krNo": "KR2",
+      "status": "已取消",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "YbNZdJS1vnVGLRAZMZKSXD",
+      "year": 2026,
+      "name": "已有剧情大纲整理",
+      "area": "事业",
+      "goalId": "O-W4",
+      "goalName": "剧情整理",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 25,
+      "monthlyReview": false
+    },
+    {
+      "id": "Krdoig6Sv7KnYUppqDAXIT",
+      "year": 2026,
+      "name": "全部角色设定整理",
+      "area": "事业",
+      "goalId": "O-W4",
+      "goalName": "剧情整理",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "xuHhxm508vsysL5SiTJUbf",
+      "year": 2026,
+      "name": "完成两部剧情小说",
+      "area": "事业",
+      "goalId": "O-W4",
+      "goalName": "剧情整理",
+      "krNo": "KR3",
+      "status": "进行中",
+      "progress": 10,
+      "monthlyReview": false
+    },
+    {
+      "id": "ecSsyiQ6vpBtb244sAAruT",
+      "year": 2027,
+      "name": "稳稳可以上厕所",
+      "area": "育儿",
+      "goalId": "O-E1",
+      "goalName": "稳稳可独立吃喝拉撒睡",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "Tiq5h9sYwogaShLItUTNRU",
+      "year": 2027,
+      "name": "稳稳可以不用特殊做饭",
+      "area": "育儿",
+      "goalId": "O-E1",
+      "goalName": "稳稳可独立吃喝拉撒睡",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 10,
+      "monthlyReview": false
+    },
+    {
+      "id": "0HYbYcM4qLvS2bpEmarRwu",
+      "year": 2027,
+      "name": "体重 65kg",
+      "area": "健康",
+      "goalId": "O-H1",
+      "goalName": "减重减脂",
+      "krNo": "KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "vYBRWqnA3HzTFOIiAjQbxH",
+      "year": 2027,
+      "name": "体脂率 30%",
+      "area": "健康",
+      "goalId": "O-H1",
+      "goalName": "减重减脂",
+      "krNo": "KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "Teckh99sgXLxSDo6sHIXR9",
+      "year": 2027,
+      "name": "便秘总次数<100",
+      "area": "健康",
+      "goalId": "O-H2",
+      "goalName": "肠胃健康",
+      "krNo": "KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "JjdTEx1WLTwtFGqMU1UaNa",
+      "year": 2027,
+      "name": "达喜不超过80片",
+      "area": "健康",
+      "goalId": "O-H2",
+      "goalName": "肠胃健康",
+      "krNo": "KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "sedwU4QgnQN0VKsOpMb5cf",
+      "year": 2027,
+      "name": "解决虫子问题",
+      "area": "生活",
+      "goalId": "O-L1",
+      "goalName": "家务",
+      "krNo": "KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "L9Pu1nOPTflerTfw52nPRm",
+      "year": 2027,
+      "name": "用上自己的APP",
+      "area": "生活",
+      "goalId": "O-L1",
+      "goalName": "家务",
+      "krNo": "KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "cI3jiGnC4D9REcMEi1AHIk",
+      "year": 2027,
+      "name": "上完剩余画画课程",
+      "area": "生活",
+      "goalId": "O-L2",
+      "goalName": "兴趣",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "Hp8zS7dSIXYxgwj7BELBxt",
+      "year": 2027,
+      "name": "可以独立作画各种人体",
+      "area": "生活",
+      "goalId": "O-L2",
+      "goalName": "兴趣",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "s1nPURjRO2Zqh77qBs9glU",
+      "year": 2027,
+      "name": "模拟大稳游戏发布",
+      "area": "事业",
+      "goalId": "O-W1",
+      "goalName": "游戏&软件",
+      "krNo": "KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "OnUU9JIRi98c6hmSyNHXAH",
+      "year": 2027,
+      "name": "已有剧情大纲整理",
+      "area": "事业",
+      "goalId": "O-W2",
+      "goalName": "剧情",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "ZDjWmtnPZkw2Af4sBSVa3V",
+      "year": 2027,
+      "name": "全部角色设定整理",
+      "area": "事业",
+      "goalId": "O-W2",
+      "goalName": "剧情",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "bCnxpJa6f8rJNSY21hjGdq",
+      "year": 2027,
+      "name": "完成全部已有剧情小说",
+      "area": "事业",
+      "goalId": "O-W2",
+      "goalName": "剧情",
+      "krNo": "KR3",
+      "status": "进行中",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "AngVT97bKmv0ybZ3u0do48",
+      "year": 2027,
+      "name": "准备10篇公众号文章并开设公众号",
+      "area": "事业",
+      "goalId": "O-W3",
+      "goalName": "社区经营",
+      "krNo": "KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "qzLmvNMZ3P6RcfgqtS41Gd",
+      "year": 2027,
+      "name": "周更游戏视频",
+      "area": "事业",
+      "goalId": "O-W3",
+      "goalName": "社区经营",
+      "krNo": "KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "6W6CDPc167VbEz7yexyT5N",
+      "year": 2027,
+      "name": "考下教师资格证",
+      "area": "事业",
+      "goalId": "O-W4",
+      "goalName": "前景扩展",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 50,
+      "monthlyReview": false
+    },
+    {
+      "id": "lHvzwTmr6SQeJujjD2nKz1",
+      "year": 2027,
+      "name": "稳定新东方兼职（每月均有课）",
+      "area": "事业",
+      "goalId": "O-W4",
+      "goalName": "前景扩展",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 0,
+      "monthlyReview": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "L82HgBrYjad3lXeBcqhBSZ",
+      "no": "T-001",
+      "title": "111",
+      "krId": "",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": "{\"freq\":\"daily\",\"weekdays\":[],\"day\":1,\"interval\":1,\"time\":\"\"}",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "",
+      "projectCode": ""
+    },
+    {
+      "id": "hjnNba1D9gxas9GlMGPPgE",
+      "no": "T-002",
+      "title": "学习Flutter并手搓app",
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-003 · 项目：no-more-universe",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "世界观",
+      "projectCode": ""
+    },
+    {
+      "id": "kGDaKXKYGAuZzuDegIrdTT",
+      "no": "T-003",
+      "title": "添加AI工具免费积分管理功能",
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-013 · 项目：expiry-no-way",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "别想过期",
+      "projectCode": ""
+    },
+    {
+      "id": "EIH2hCq2jX4TlubGoBECT7",
+      "no": "T-004",
+      "title": "添加保修期管理功能",
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "status": "待开始",
+      "priority": "🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-012 · 项目：expiry-no-way",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "别想过期",
+      "projectCode": ""
+    },
+    {
+      "id": "v5BEGWQCiBvvmFMkDQkNKM",
+      "no": "T-005",
+      "title": "添加分类功能",
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "status": "待开始",
+      "priority": "🌟🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-009 · 项目：expiry-no-way",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "别想过期",
+      "projectCode": ""
+    },
+    {
+      "id": "BZohfWcBCnIcFqx6aXNTC4",
+      "no": "T-006",
+      "title": "添加剩余数量功能",
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-011 · 项目：expiry-no-way",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "别想过期",
+      "projectCode": ""
+    },
+    {
+      "id": "k6Sq3n00yjejQo2XaFutHM",
+      "no": "T-007",
+      "title": "添加拍照·上传图片提取文字的功能",
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "status": "待开始",
+      "priority": "🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-014 · 项目：expiry-no-way",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "别想过期",
+      "projectCode": ""
+    },
+    {
+      "id": "BgtpYqy1rEmP82JR9Fj3tt",
+      "no": "T-008",
+      "title": "编写模拟大稳策划书",
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "status": "待开始",
+      "priority": "🌟🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-007 · 项目：stable-simulation",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "模拟大稳",
+      "projectCode": ""
+    },
+    {
+      "id": "AiEapGXReLjMVZkw2I2Z3F",
+      "no": "T-009",
+      "title": "创建公众号并制定更新计划",
+      "krId": "01HqsGfcOtQglNUki7Ikk7",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-010",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "",
+      "projectCode": ""
+    },
+    {
+      "id": "BUOo9kIwXfjIQuXbFL5Jif",
+      "no": "T-010",
+      "title": "学习Agent原理",
+      "krId": "",
+      "status": "待开始",
+      "priority": "🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-004",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "",
+      "projectCode": ""
+    },
+    {
+      "id": "P4cVaNB4psXOhxUjVfmHA6",
+      "no": "T-011",
+      "title": "整理App store上架经验",
+      "krId": "",
+      "status": "待开始",
+      "priority": "🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-001",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "",
+      "projectCode": ""
+    },
+    {
+      "id": "lAIA4bHUJRVGkudwSHc5so",
+      "no": "T-012",
+      "title": "整理Git服务器搭建经验",
+      "krId": "",
+      "status": "待开始",
+      "priority": "🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-002",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "",
+      "projectCode": ""
+    },
+    {
+      "id": "DkLz5jX9oo7jdf57wqxvFZ",
+      "no": "T-013",
+      "title": "确定3月份课程安排并办好去日本的签证",
+      "krId": "",
+      "status": "待开始",
+      "priority": "🌟🌟🌟🌟🌟",
+      "dueDate": "2027-01-31",
+      "doneDate": "",
+      "note": "原任务ID：T-015 · 项目：life",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [
+        {
+          "text": "确定3月份课程 -> 已通知新东方3月前半月无法接课",
+          "done": true
+        },
+        {
+          "text": "买机票",
+          "done": false
+        },
+        {
+          "text": "办签证",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": "",
+      "project": "",
+      "projectCode": ""
+    },
+    {
+      "id": "8rN84rYILoiLq7nQ1o5DtZ",
+      "no": "T-014",
+      "title": "发布flutter优化版本",
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "status": "进行中",
+      "priority": "🌟🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-008 · 项目：expiry-no-way",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": "",
+      "project": "别想过期",
+      "projectCode": ""
+    },
+    {
+      "id": "A3vDuFLjhtdgbPUEUd3xqO",
+      "no": "T-015",
+      "title": "完成数学课备课",
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "status": "进行中",
+      "priority": "🌟🌟🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "原任务ID：T-006 · 项目：xdf",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [
+        {
+          "text": "1+A",
+          "done": true
+        },
+        {
+          "text": "2+B",
+          "done": true
+        },
+        {
+          "text": "3+C",
+          "done": true
+        },
+        {
+          "text": "近4年的真题",
+          "done": false
+        },
+        {
+          "text": "令和真题",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": "",
+      "project": "",
+      "projectCode": ""
+    },
+    {
+      "id": "n2nZYvBCm4hLGcoZvSuZMx",
+      "no": "T-016",
+      "title": "护照续签",
+      "krId": "",
+      "status": "进行中",
+      "priority": "🌟🌟🌟🌟🌟",
+      "dueDate": "2026-11-30",
+      "doneDate": "",
+      "note": "原任务ID：T-017 · 项目：life",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [
+        {
+          "text": "预约办理时间",
+          "done": true
+        },
+        {
+          "text": "办理手续",
+          "done": false
+        },
+        {
+          "text": "新护照邮寄到家",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": "",
+      "project": "",
+      "projectCode": ""
+    }
+  ],
+  "reviews": [
+    {
+      "id": "x7ItkRo6LJfp6fEt2EnFyp",
+      "year": 2026,
+      "month": 1,
+      "krId": "RUljrKT9Wulfg0D5pAH6YG",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "br3Jd5P94Rl2QLeZf6P7vL",
+      "year": 2026,
+      "month": 2,
+      "krId": "RUljrKT9Wulfg0D5pAH6YG",
+      "goal": "/",
+      "result": "部分完成",
+      "analysis": "空港/海泰完成，青光不考虑，河西/南开/和平待考察"
+    },
+    {
+      "id": "L4YoUmtaYPgeGZVyWqYFxh",
+      "year": 2026,
+      "month": 3,
+      "krId": "RUljrKT9Wulfg0D5pAH6YG",
+      "goal": "/",
+      "result": "维持",
+      "analysis": "/"
+    },
+    {
+      "id": "APAoUc93luAuXbBX7kWIOZ",
+      "year": 2026,
+      "month": 4,
+      "krId": "RUljrKT9Wulfg0D5pAH6YG",
+      "goal": "/",
+      "result": "维持",
+      "analysis": "/"
+    },
+    {
+      "id": "Weeg7FGX1cjiLYDin8j1Yr",
+      "year": 2026,
+      "month": 5,
+      "krId": "RUljrKT9Wulfg0D5pAH6YG",
+      "goal": "/",
+      "result": "不需要",
+      "analysis": "决定不买房"
+    },
+    {
+      "id": "iW0MmivNf7kKeD61mIks6h",
+      "year": 2026,
+      "month": 1,
+      "krId": "xjRhn8e1C28mRZKkLTZYTG",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "oboXry5ylAajIz2yMFPV14",
+      "year": 2026,
+      "month": 2,
+      "krId": "xjRhn8e1C28mRZKkLTZYTG",
+      "goal": "/",
+      "result": "决定不买",
+      "analysis": "对比上私立校不值，也没需求"
+    },
+    {
+      "id": "NmdZzLlWtWZFpDnX97ek1x",
+      "year": 2026,
+      "month": 3,
+      "krId": "xjRhn8e1C28mRZKkLTZYTG",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "zdv8Cyi3IO1vbZFgtUDvoZ",
+      "year": 2026,
+      "month": 4,
+      "krId": "xjRhn8e1C28mRZKkLTZYTG",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "YAhgqFFIFCUxPjcGgJsWpJ",
+      "year": 2026,
+      "month": 5,
+      "krId": "xjRhn8e1C28mRZKkLTZYTG",
+      "goal": "/",
+      "result": "确认",
+      "analysis": "不再需要调查"
+    },
+    {
+      "id": "Zfyr8uPn2D2Fz3tfMrTnvB",
+      "year": 2026,
+      "month": 1,
+      "krId": "3reZXjEsOBL0hBPtT2ZORz",
+      "goal": "/",
+      "result": "90%",
+      "analysis": "个别天睡觉时间错位"
+    },
+    {
+      "id": "78HQn53LyuIOfKm4W6UU6m",
+      "year": 2026,
+      "month": 2,
+      "krId": "3reZXjEsOBL0hBPtT2ZORz",
+      "goal": "/",
+      "result": "95%",
+      "analysis": "偶有错位，影响不大"
+    },
+    {
+      "id": "tfvtr7uEKk7EUMUJHsyprp",
+      "year": 2026,
+      "month": 3,
+      "krId": "3reZXjEsOBL0hBPtT2ZORz",
+      "goal": "/",
+      "result": "80%",
+      "analysis": "大运动发育期+周岁，节奏变化"
+    },
+    {
+      "id": "7cALpelnF9C10G72dIjpu6",
+      "year": 2026,
+      "month": 4,
+      "krId": "3reZXjEsOBL0hBPtT2ZORz",
+      "goal": "/",
+      "result": "50%",
+      "analysis": "感冒+搬家导致紊乱"
+    },
+    {
+      "id": "3cAWHxCx8s1HOY6wvCmH7s",
+      "year": 2026,
+      "month": 5,
+      "krId": "3reZXjEsOBL0hBPtT2ZORz",
+      "goal": "/",
+      "result": "90%",
+      "analysis": "晚上不太好睡着，睡着后没问题"
+    },
+    {
+      "id": "ypSxdhQE3f2xOp8q7Nj1tp",
+      "year": 2026,
+      "month": 6,
+      "krId": "3reZXjEsOBL0hBPtT2ZORz",
+      "goal": "/",
+      "result": "100%",
+      "analysis": "基本固定"
+    },
+    {
+      "id": "GVc56TLGejyHxLsnFaTBz9",
+      "year": 2026,
+      "month": 1,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "eH7nzu1svpdjRNE3PUTNLO",
+      "year": 2026,
+      "month": 2,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "VQvNTSVgIlx671Lfdf4RWo",
+      "year": 2026,
+      "month": 3,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "qQVZGYGAxKCMBeVRvDURTm",
+      "year": 2026,
+      "month": 4,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "jd22fyktqdVQtlnM7gdm3k",
+      "year": 2026,
+      "month": 5,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "8JSCxWIf713zXc1FgLI2ck",
+      "year": 2026,
+      "month": 6,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "i71fzh2Mg0v13PRWD4ThKU",
+      "year": 2026,
+      "month": 7,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "mKOQkzixEzHhRbtGD0Ogu4",
+      "year": 2026,
+      "month": 8,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "yFbUYmpK2s3g6zueGatw7B",
+      "year": 2026,
+      "month": 9,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "可以吃正常的主食（米饭、馒头等）",
+      "result": "完成",
+      "analysis": ""
+    },
+    {
+      "id": "uzqb6rzTYrz9NTUANQMHWZ",
+      "year": 2026,
+      "month": 10,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "本月要打的疫苗比较多，不做饮食变化"
+    },
+    {
+      "id": "kT0q6iv0Mb3oIncj0dld7O",
+      "year": 2026,
+      "month": 11,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "/",
+      "result": "新添加芹菜、紫甘蓝、香菇，均可正常食用",
+      "analysis": "仍需打疫苗，不做过大变化"
+    },
+    {
+      "id": "9Vy5T7cf7pnD879ugIXR0G",
+      "year": 2026,
+      "month": 12,
+      "krId": "hzYdWpzLx0tnwfl2ay5tBu",
+      "goal": "丰富菜单",
+      "result": "",
+      "analysis": "仍需打疫苗，不做过大变化。总目标延续至下年。"
+    },
+    {
+      "id": "pW2YRYYxzSno7fFaxRdk9V",
+      "year": 2026,
+      "month": 1,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "UZtqYZRHihw84Wqiws91XQ",
+      "year": 2026,
+      "month": 2,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "eXHBvD5lHXmL9IpgvTgxZj",
+      "year": 2026,
+      "month": 3,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "mOhs2jafBFqfDLdoG9oIx8",
+      "year": 2026,
+      "month": 4,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "IaRZJ7dmRW9mQe9GQ2sV5R",
+      "year": 2026,
+      "month": 5,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "vTFHvG0o7d8hPNGv9kgDAp",
+      "year": 2026,
+      "month": 6,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "5AVJuArVa4NJoudc1CrHsH",
+      "year": 2026,
+      "month": 7,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "coSIAdK0WsLhSJc9Iy10ws",
+      "year": 2026,
+      "month": 8,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "HBR5mtjX3tKXeq0alUaEzT",
+      "year": 2026,
+      "month": 9,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "w33lPz4XgCxxsHyo22cFNI",
+      "year": 2026,
+      "month": 10,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "ajMihWV12STkukPo4Bj9oG",
+      "year": 2026,
+      "month": 11,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未开始"
+    },
+    {
+      "id": "iy1xDi9XwFZnRLfqJtaw2Y",
+      "year": 2026,
+      "month": 12,
+      "krId": "KCIVI6AOF5EzioklLd1JvK",
+      "goal": "完成统计",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "C5HcI6xJ3TwAapg71ah1zn",
+      "year": 2026,
+      "month": 1,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "/",
+      "result": "76",
+      "analysis": "/"
+    },
+    {
+      "id": "gkq56D42Dho1eDj4ioaPeR",
+      "year": 2026,
+      "month": 2,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "/",
+      "result": "75.6",
+      "analysis": "/"
+    },
+    {
+      "id": "Ot3beolgUDFtvGwHzTUXfB",
+      "year": 2026,
+      "month": 3,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "/",
+      "result": "—",
+      "analysis": "未测"
+    },
+    {
+      "id": "2J8HHIVe969jQCez54oXIP",
+      "year": 2026,
+      "month": 4,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "/",
+      "result": "73.25",
+      "analysis": "/"
+    },
+    {
+      "id": "we07GUTEAjLhQKoOQmHT3o",
+      "year": 2026,
+      "month": 5,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "/",
+      "result": "73.35",
+      "analysis": "/"
+    },
+    {
+      "id": "wt6w89UfLzn04qlYOAFoeI",
+      "year": 2026,
+      "month": 6,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "/",
+      "result": "72",
+      "analysis": "/"
+    },
+    {
+      "id": "jrwlCKqDILQl81gMpmFdqj",
+      "year": 2026,
+      "month": 7,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "PwxxybxW1YacEaypGIzCqn",
+      "year": 2026,
+      "month": 8,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "92iPCTHOETNPYEMFGMrOm7",
+      "year": 2026,
+      "month": 9,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "73",
+      "result": "73.95",
+      "analysis": ""
+    },
+    {
+      "id": "IFrME7gYM9PbPxQjqEbwXq",
+      "year": 2026,
+      "month": 10,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "72",
+      "result": "75.20",
+      "analysis": ""
+    },
+    {
+      "id": "sic0ZTfXZz4pamOYznq1Gp",
+      "year": 2026,
+      "month": 11,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "74",
+      "result": "73.45",
+      "analysis": "饭中且未上厕所。确实有所进步。本月达标"
+    },
+    {
+      "id": "BL8R0M5vvApDZtI2mYY5LE",
+      "year": 2026,
+      "month": 12,
+      "krId": "JtEyP5YZxCX2ih5KQxsnum",
+      "goal": "72",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "f7QlunFLwWwdz4JAE6YPMi",
+      "year": 2026,
+      "month": 1,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "/",
+      "result": "39.5",
+      "analysis": "/"
+    },
+    {
+      "id": "VFV2LtTDtIjicO1QrYSVft",
+      "year": 2026,
+      "month": 2,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "/",
+      "result": "39.4",
+      "analysis": "/"
+    },
+    {
+      "id": "Td8kz2eqoKEwFr0dpvPjsW",
+      "year": 2026,
+      "month": 3,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "/",
+      "result": "—",
+      "analysis": "未测"
+    },
+    {
+      "id": "STgaSt3U8CvXzEGNGUhILu",
+      "year": 2026,
+      "month": 4,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "/",
+      "result": "38.3",
+      "analysis": "/"
+    },
+    {
+      "id": "mPddrcyWJyw8peNobJ1Oxu",
+      "year": 2026,
+      "month": 5,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "/",
+      "result": "38",
+      "analysis": "/"
+    },
+    {
+      "id": "5P9weU3a38XyQOrJa1503e",
+      "year": 2026,
+      "month": 6,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "/",
+      "result": "36",
+      "analysis": "/"
+    },
+    {
+      "id": "4kFE3JzN8XMdsQXFuF99Oq",
+      "year": 2026,
+      "month": 7,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "azZjVNZxD0xy3ElzztnGwv",
+      "year": 2026,
+      "month": 8,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "SORtYX4j2n9cr0h4qJ5Ac0",
+      "year": 2026,
+      "month": 9,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "38%",
+      "result": "38.5%",
+      "analysis": ""
+    },
+    {
+      "id": "pCxJp5fFhypzzXVbU6avDo",
+      "year": 2026,
+      "month": 10,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "37%",
+      "result": "38.9%",
+      "analysis": ""
+    },
+    {
+      "id": "XwHhmzJhRZRQ075jDulprx",
+      "year": 2026,
+      "month": 11,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "38%",
+      "result": "38.3%",
+      "analysis": "虽未达标但进步明显。"
+    },
+    {
+      "id": "2cV2GAFcHuYpdAjQ05BdNA",
+      "year": 2026,
+      "month": 12,
+      "krId": "55gNchoIRnhFJjSCNFKkgz",
+      "goal": "37%",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "8BU4cFuO4xFZM5YAQeEkCs",
+      "year": 2026,
+      "month": 1,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "/",
+      "result": "6.75",
+      "analysis": "/"
+    },
+    {
+      "id": "msGbGZAjrSbDSiF57a08dR",
+      "year": 2026,
+      "month": 2,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "/",
+      "result": "6.5",
+      "analysis": "/"
+    },
+    {
+      "id": "4fUCpw6WBNtV2rMmNRRBGy",
+      "year": 2026,
+      "month": 3,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "/",
+      "result": "7.5",
+      "analysis": "/"
+    },
+    {
+      "id": "APo48gVuJohA52moJRC37b",
+      "year": 2026,
+      "month": 4,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "/",
+      "result": "7.25",
+      "analysis": "7h15min"
+    },
+    {
+      "id": "bC5ghmoi4AU3NyR1f9rG59",
+      "year": 2026,
+      "month": 5,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "/",
+      "result": "—",
+      "analysis": "手表表带不舒服未记录，体感基本达成"
+    },
+    {
+      "id": "82wE4YVMPzjdVQbsFH3oPM",
+      "year": 2026,
+      "month": 6,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "/",
+      "result": "7",
+      "analysis": "/"
+    },
+    {
+      "id": "iZT9fRNHAZLCEQaNzDZQKe",
+      "year": 2026,
+      "month": 7,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "LDily4rEmLJZusmdi6ef3B",
+      "year": 2026,
+      "month": 8,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "vwrOmmvOjbsQOBKbdnxaQY",
+      "year": 2026,
+      "month": 9,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "",
+      "result": "全部完成",
+      "analysis": "戴手表睡觉不舒服也不方便，就算了。目前整体来讲每日半夜不需要起床照顾孩子，平均睡眠时间大约在6-7小时，已经算完成目标了。"
+    },
+    {
+      "id": "32sdFdpHUPNtHDiP8IWw5y",
+      "year": 2026,
+      "month": 10,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "zZSHYSZ95PXK6RFL2VXN2Y",
+      "year": 2026,
+      "month": 11,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "ETk1nrdmJ5O5XtknZE5xsJ",
+      "year": 2026,
+      "month": 12,
+      "krId": "nP49iccf8z3pbct62bG7gp",
+      "goal": "",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "8xhFks1bycJtQBQtQXUSUx",
+      "year": 2026,
+      "month": 1,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "B8IkHWKmvC6mLv6xYw5zaV",
+      "year": 2026,
+      "month": 2,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "bKzK6RBWGTxPcKv7gtcKO3",
+      "year": 2026,
+      "month": 3,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "ExcYPIAqZNzahueekCoo3L",
+      "year": 2026,
+      "month": 4,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "J6DDxf0Y4jifBtnKx0RTJv",
+      "year": 2026,
+      "month": 5,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "0EGF12CBnJsqWrohx2cmQy",
+      "year": 2026,
+      "month": 6,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "NBsqI1LP0fwCE4lsHdTO8e",
+      "year": 2026,
+      "month": 7,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "dQgWvZb5xNg0rBgUav0Xlx",
+      "year": 2026,
+      "month": 8,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "2saFKnMlkqP9Gr2oXsnLd0",
+      "year": 2026,
+      "month": 9,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "zN6sekpHdnz9VLJrXXoNq0",
+      "year": 2026,
+      "month": 10,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "ykUb6No0HBLZRnpDr8wWnj",
+      "year": 2026,
+      "month": 11,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "0",
+      "analysis": ""
+    },
+    {
+      "id": "AgnqYGvFNfDcujhgeBrdq6",
+      "year": 2026,
+      "month": 12,
+      "krId": "hrTMoJXGIWagL1qxF2KaEy",
+      "goal": "0",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "N0xvFCDade5obGo2kfqXyh",
+      "year": 2026,
+      "month": 1,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "/",
+      "result": "10",
+      "analysis": "累计 10"
+    },
+    {
+      "id": "TZnYfZwYEPwrwxY9aZCIUN",
+      "year": 2026,
+      "month": 2,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "/",
+      "result": "3",
+      "analysis": "累计 13"
+    },
+    {
+      "id": "mAZNQ2jpwX07p1OPr0zdVm",
+      "year": 2026,
+      "month": 3,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "/",
+      "result": "31",
+      "analysis": "累计 44"
+    },
+    {
+      "id": "lJdyCwrewRBhqrIHEpfeq6",
+      "year": 2026,
+      "month": 4,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "/",
+      "result": "3",
+      "analysis": "累计 47"
+    },
+    {
+      "id": "aaddhuEZZ0TFhN1pdegVRa",
+      "year": 2026,
+      "month": 5,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "/",
+      "result": "4",
+      "analysis": "累计 51"
+    },
+    {
+      "id": "xr70L8SmnGJXzIXfMyIFg6",
+      "year": 2026,
+      "month": 6,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "/",
+      "result": "0",
+      "analysis": "累计 51"
+    },
+    {
+      "id": "GYGnfFB2IAtTtIT2p3jDuS",
+      "year": 2026,
+      "month": 7,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "KKkhNXM1dFJSzp4EIFyyro",
+      "year": 2026,
+      "month": 8,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "ZHM9rCqmsWZpCEF5GK3uus",
+      "year": 2026,
+      "month": 9,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "<4",
+      "result": "3",
+      "analysis": "累计 54"
+    },
+    {
+      "id": "uctpScVzlZYBPHzC1UhmJu",
+      "year": 2026,
+      "month": 10,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "<4",
+      "result": "2",
+      "analysis": "累计 56"
+    },
+    {
+      "id": "iLeyeTR4F7bOYNzx0d1cPC",
+      "year": 2026,
+      "month": 11,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "<4",
+      "result": "4",
+      "analysis": "累计 80"
+    },
+    {
+      "id": "1a2byni3C31N6zXiAzynsg",
+      "year": 2026,
+      "month": 12,
+      "krId": "1Z6sf9zNDo1Gt6p5h32O7c",
+      "goal": "<4",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "ve4MnlvGNMkLkQsVQaflhm",
+      "year": 2026,
+      "month": 1,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "×",
+      "analysis": "未安排"
+    },
+    {
+      "id": "BwWT5vgIKlz5hovwrWTNvI",
+      "year": 2026,
+      "month": 2,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "XzsZnWlWMwbTju085S1cth",
+      "year": 2026,
+      "month": 3,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "xYA3Nkk25bkbVTfFJknnpO",
+      "year": 2026,
+      "month": 4,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "kyZ5VcEvW1kpfjDQ92ny4x",
+      "year": 2026,
+      "month": 5,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "联系孙大夫",
+      "analysis": "无门诊安排，后两周没时间"
+    },
+    {
+      "id": "B6VotxRkpUfEiZSdNbMnv9",
+      "year": 2026,
+      "month": 6,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "完成",
+      "analysis": "找了其他大夫，检查说没蛀牙"
+    },
+    {
+      "id": "BfycOH4F7M4YflnNDwsb1m",
+      "year": 2026,
+      "month": 7,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "LDAgnoD5QMwHg5fQMjDs6l",
+      "year": 2026,
+      "month": 8,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "mUd6j6fUZ4ygRJ6G6ySOFp",
+      "year": 2026,
+      "month": 9,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "/",
+      "result": "还需要再去",
+      "analysis": "发现有牙缝有蛀牙，还是需要再去看一下"
+    },
+    {
+      "id": "343zgb5YDZTQihX1hFdl4t",
+      "year": 2026,
+      "month": 10,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "补牙缝",
+      "result": "×",
+      "analysis": "没时间"
+    },
+    {
+      "id": "BODHEIm6e4pJ4Nt32u4tcl",
+      "year": 2026,
+      "month": 11,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "补牙缝",
+      "result": "×",
+      "analysis": "没时间"
+    },
+    {
+      "id": "GR9TqQZqwAKDf7puKGsHo7",
+      "year": 2026,
+      "month": 12,
+      "krId": "46kmXUzty1sPKCJ31mKeRv",
+      "goal": "补牙缝",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "2124a4wARespLDVSBvplnB",
+      "year": 2026,
+      "month": 1,
+      "krId": "tjtprM3Y8RlUEKvhV6eg2J",
+      "goal": "/",
+      "result": "×",
+      "analysis": "未安排"
+    },
+    {
+      "id": "HifHHPeGcDr2KIP3kn7nKd",
+      "year": 2026,
+      "month": 2,
+      "krId": "tjtprM3Y8RlUEKvhV6eg2J",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "hA1IPqidxS6SMqhHtkLXhJ",
+      "year": 2026,
+      "month": 3,
+      "krId": "tjtprM3Y8RlUEKvhV6eg2J",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "sLQ1cRnyBPmu7JgZeAlqy6",
+      "year": 2026,
+      "month": 4,
+      "krId": "tjtprM3Y8RlUEKvhV6eg2J",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "VSFragBWG65M3HZ2fqZeJn",
+      "year": 2026,
+      "month": 5,
+      "krId": "tjtprM3Y8RlUEKvhV6eg2J",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "pqchTk72PuVxQCvGPlMQgK",
+      "year": 2026,
+      "month": 6,
+      "krId": "tjtprM3Y8RlUEKvhV6eg2J",
+      "goal": "/",
+      "result": "咨询中",
+      "analysis": "获取孙大夫意见"
+    },
+    {
+      "id": "phn50ZBMhDlUljs3fnbrqg",
+      "year": 2026,
+      "month": 7,
+      "krId": "tjtprM3Y8RlUEKvhV6eg2J",
+      "goal": "/",
+      "result": "取消",
+      "analysis": "不处理了，等自己扛不住了再说"
+    },
+    {
+      "id": "Bc2Cmdp5vcue8kF1HWJwxg",
+      "year": 2026,
+      "month": 1,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "Is5trhyuOg2y0HnRUg3nfI",
+      "year": 2026,
+      "month": 2,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "v1gaL1dv0oYjsPQbtD9iUB",
+      "year": 2026,
+      "month": 3,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "ZnQKTeBrGaPe3xiYDfeXFT",
+      "year": 2026,
+      "month": 4,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "JEgmlRWcTrhZNC6SiQT2CZ",
+      "year": 2026,
+      "month": 5,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "Z64PzEDkjD8Di8VPTaOWFI",
+      "year": 2026,
+      "month": 6,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "H4P3YYZJwSNjf86XAnwy7K",
+      "year": 2026,
+      "month": 7,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "8HtzeWEar220pGqbS0XnHe",
+      "year": 2026,
+      "month": 8,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "ZBhMOnuBVSKNw1rTIqrk6j",
+      "year": 2026,
+      "month": 9,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "GfOHQIEi8ZpLk6LcvfHuJV",
+      "year": 2026,
+      "month": 10,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "eI3jQxxzM91ecpeDKu8AHE",
+      "year": 2026,
+      "month": 11,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "uoa6egPt7O7udVTbMdTjog",
+      "year": 2026,
+      "month": 12,
+      "krId": "mVtZEwWAQd1yEaSQ7a438K",
+      "goal": "请教练评估",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "Ia9p8X6LOGbqyh1Wcb7pB2",
+      "year": 2026,
+      "month": 1,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "3",
+      "analysis": "累计 3"
+    },
+    {
+      "id": "QG1HJHSMgo5B44VH2W2Io0",
+      "year": 2026,
+      "month": 2,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "5",
+      "analysis": "累计 8"
+    },
+    {
+      "id": "DmiNpylegfu1tzyY2cx5UH",
+      "year": 2026,
+      "month": 3,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "2",
+      "analysis": "累计 10"
+    },
+    {
+      "id": "Qw0cHnJwpzFF0iFrDSj2uu",
+      "year": 2026,
+      "month": 4,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "1",
+      "analysis": "累计 11"
+    },
+    {
+      "id": "JcorrYCKmlsrz1cMopTeZk",
+      "year": 2026,
+      "month": 5,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "2",
+      "analysis": "累计 13"
+    },
+    {
+      "id": "T3TiuUfB60lhwNrORCXhHa",
+      "year": 2026,
+      "month": 6,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "0",
+      "analysis": "累计 13"
+    },
+    {
+      "id": "KqHvb6itMNsVBlNRjosLwZ",
+      "year": 2026,
+      "month": 7,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "dM7LvlfbTFyP8RaIRfEXOH",
+      "year": 2026,
+      "month": 8,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "EhpSTFuvIN6qwJlTblLs2p",
+      "year": 2026,
+      "month": 9,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "1",
+      "analysis": "累计 14"
+    },
+    {
+      "id": "WNVQ37WSWTgXznYN0f85jh",
+      "year": 2026,
+      "month": 10,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "1",
+      "analysis": "累计 15"
+    },
+    {
+      "id": "yhk6M3NQTpKFRUZAydw5mp",
+      "year": 2026,
+      "month": 11,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "1",
+      "analysis": "累计 16"
+    },
+    {
+      "id": "kHDvX2hwgudeGrQTSR7eb5",
+      "year": 2026,
+      "month": 12,
+      "krId": "MoZhIanVZonthIMH2gjzX8",
+      "goal": "0",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "mYOA85WgPeEmm3dVVtBAcR",
+      "year": 2026,
+      "month": 1,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "JChL0Tlnm5BUkoODKOJ6Ut",
+      "year": 2026,
+      "month": 2,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "DGIMa3dgxME1muF4EloZIU",
+      "year": 2026,
+      "month": 3,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "fl8dfSXBLdFB24g5rarFLi",
+      "year": 2026,
+      "month": 4,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "60hYD0HqxjtDFOQIV5ECE4",
+      "year": 2026,
+      "month": 5,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "GhGPc7nxzT5GMDkRAo1dRd",
+      "year": 2026,
+      "month": 6,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "6tmvtJkwebALxodUep4MIU",
+      "year": 2026,
+      "month": 7,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "rdx5D3IwirKKR1HIRszJWf",
+      "year": 2026,
+      "month": 8,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "52M3LHWuwGauSPKRfV9nJH",
+      "year": 2026,
+      "month": 9,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "量尺寸买个合适的塞",
+      "result": "已下单",
+      "analysis": ""
+    },
+    {
+      "id": "4AVwJY9Ddp7ATKnC1LINvS",
+      "year": 2026,
+      "month": 10,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "确认塞子是否合适",
+      "result": "能放下，但是漏水会有延迟，目前勉强能接受",
+      "analysis": ""
+    },
+    {
+      "id": "tDJ1c0n1BiybQmiN3dP72s",
+      "year": 2026,
+      "month": 11,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "没虫子，不臭",
+      "result": "虫子还是有，不过好像不是地沟的虫子\n只要做饭时有开窗就不会臭，目前还凑合",
+      "analysis": ""
+    },
+    {
+      "id": "4MT8MhmdNNtWZSAIbSAHnR",
+      "year": 2026,
+      "month": 12,
+      "krId": "YgsVWWoaR186pe9oBd6MqC",
+      "goal": "",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "nWIkJ0JAX12OnvuwZZ2XLg",
+      "year": 2026,
+      "month": 1,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "/",
+      "result": "100%",
+      "analysis": "日语+画画"
+    },
+    {
+      "id": "anoEPVurNu6HVl1iPfhawq",
+      "year": 2026,
+      "month": 2,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "/",
+      "result": "100%",
+      "analysis": "/"
+    },
+    {
+      "id": "A9NrxcIZms3azLUMEyvfRg",
+      "year": 2026,
+      "month": 3,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "/",
+      "result": "日教面试",
+      "analysis": "/"
+    },
+    {
+      "id": "ipWtfIOFq2PAKBhBYzKGvm",
+      "year": 2026,
+      "month": 4,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "/",
+      "result": "加了练字",
+      "analysis": "新增了练字"
+    },
+    {
+      "id": "kPJot2g3c6t8eePhd58RtI",
+      "year": 2026,
+      "month": 5,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "/",
+      "result": "×",
+      "analysis": "练字没空"
+    },
+    {
+      "id": "F9Gqd1mZe4D4yovWbAJQxo",
+      "year": 2026,
+      "month": 6,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "/",
+      "result": "练字未做",
+      "analysis": "/"
+    },
+    {
+      "id": "pDHhazpTctFm80j0jzdOOT",
+      "year": 2026,
+      "month": 7,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "Ah5dcLm9PJ7QDVQQRKdbLQ",
+      "year": 2026,
+      "month": 8,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "BYxXn1AnnGV0n8hfv9pvJq",
+      "year": 2026,
+      "month": 9,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "调整目标",
+      "result": "两项兴趣定为画画和游戏",
+      "analysis": "没有超出范围，但游戏时间需要缩减"
+    },
+    {
+      "id": "y29SRA7lSgvDafwU87az8r",
+      "year": 2026,
+      "month": 10,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "<画画+游戏",
+      "result": "100%",
+      "analysis": ""
+    },
+    {
+      "id": "wqGU9lnKPE4n8PzoAeKROw",
+      "year": 2026,
+      "month": 11,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "<画画+游戏",
+      "result": "100%",
+      "analysis": ""
+    },
+    {
+      "id": "xIR5Ee2VP2LuCBOtkrW8qX",
+      "year": 2026,
+      "month": 12,
+      "krId": "8LAAz3wsADlBlybrQ5tTjV",
+      "goal": "<画画+游戏",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "pnrhetmQku0j2M1FZR7aXM",
+      "year": 2026,
+      "month": 1,
+      "krId": "HaxveMGIIKFhLSVPOirAPV",
+      "goal": "/",
+      "result": "取消",
+      "analysis": "优先照顾稳稳与产品产出"
+    },
+    {
+      "id": "cdyZtlMwq6v8uOQqYQ1bii",
+      "year": 2026,
+      "month": 1,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "/",
+      "result": "/",
+      "analysis": "未安排"
+    },
+    {
+      "id": "phjsiRp8FzEDazkd5i15PI",
+      "year": 2026,
+      "month": 2,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "iWqYHFZHZAhUJJqXrrCKXZ",
+      "year": 2026,
+      "month": 3,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "6tDJHMWSNjFIK7RPRcDjZy",
+      "year": 2026,
+      "month": 4,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "Ty2QPIZOR7W9swl4eAcgl8",
+      "year": 2026,
+      "month": 5,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "BafMQpM40xS6tyNPcseJr2",
+      "year": 2026,
+      "month": 6,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "/",
+      "result": "已安排",
+      "analysis": "联系老师安排好了画画课，开始继续上课，还有35节"
+    },
+    {
+      "id": "URxJbg8wOYUC9zoxB1FFW6",
+      "year": 2026,
+      "month": 7,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "3节",
+      "result": "3节",
+      "analysis": "/"
+    },
+    {
+      "id": "jdMGjEEiprFPsntV8Fq0s9",
+      "year": 2026,
+      "month": 8,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "4节",
+      "result": "4节",
+      "analysis": "/"
+    },
+    {
+      "id": "nTjens9V6S5q53OuvyLekg",
+      "year": 2026,
+      "month": 9,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "4节",
+      "result": "4节",
+      "analysis": "/"
+    },
+    {
+      "id": "K7qSVKYARdGtTjUvoNwj3b",
+      "year": 2026,
+      "month": 10,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "4节",
+      "result": "1节",
+      "analysis": "十一期间我请假一回，老师请假2回"
+    },
+    {
+      "id": "pYdjyOJ9B5YWT7Yv3vIIuC",
+      "year": 2026,
+      "month": 11,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "4节",
+      "result": "4节",
+      "analysis": "透视能力太差，下个月开始上素描。平时要多练人体。"
+    },
+    {
+      "id": "uGBwN1cXiS1L0eQr2C75l0",
+      "year": 2026,
+      "month": 12,
+      "krId": "QHuBUypXpMY7ISsaFohtB4",
+      "goal": "4节",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "talp8xAufHE0y7lOpg3nht",
+      "year": 2026,
+      "month": 1,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "/",
+      "result": "0",
+      "analysis": "累计 0"
+    },
+    {
+      "id": "C4v67VXIajMWOVK9KQfELu",
+      "year": 2026,
+      "month": 2,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "/",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "C0VyU7u56u39ItoVjGb3aY",
+      "year": 2026,
+      "month": 3,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "/",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "YsBLmdSSgkvgr6Kt2VvWGZ",
+      "year": 2026,
+      "month": 4,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "/",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "oHAyBgWxALzGyic7CNYdY3",
+      "year": 2026,
+      "month": 5,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "/",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "hXX7i1xI3E5k1Pnybv77MG",
+      "year": 2026,
+      "month": 6,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "/",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "ejrOTUzmOK4Jg2t8mu9o10",
+      "year": 2026,
+      "month": 7,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "JV1JsCPN8wBPkMbpKrr8hq",
+      "year": 2026,
+      "month": 8,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "AQKradDNFCU2p4dvtlsH3X",
+      "year": 2026,
+      "month": 9,
+      "krId": "4JAzbdZcR4oi0zPCBgLKFN",
+      "goal": "",
+      "result": "取消",
+      "analysis": "随画画课走吧"
+    },
+    {
+      "id": "PPw5uvlCfKLRQzIIkCAnDU",
+      "year": 2026,
+      "month": 1,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "L4nIcy9MMackypWKPBdCiN",
+      "year": 2026,
+      "month": 2,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "IR0UIkoBEnm7KkOE6gZBrl",
+      "year": 2026,
+      "month": 3,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "8rfwXnyfvRAYqQLpiv6PQq",
+      "year": 2026,
+      "month": 4,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "/",
+      "result": "环境搭建",
+      "analysis": "/"
+    },
+    {
+      "id": "u0owMqUjJLiGRQAzKFGE33",
+      "year": 2026,
+      "month": 5,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "/",
+      "result": "实机调试",
+      "analysis": "过期提醒开发完成"
+    },
+    {
+      "id": "6mwH1oL6EDxgZwZ9KrMs4a",
+      "year": 2026,
+      "month": 6,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "/",
+      "result": "1 个发布",
+      "analysis": "播放器发布，受限于软著要求转战 iOS"
+    },
+    {
+      "id": "pWTvUoGgSVqCe4wRS9VXhk",
+      "year": 2026,
+      "month": 7,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "q6qm3pmKIGsBeaCBRGr55N",
+      "year": 2026,
+      "month": 8,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "1. 15日之前AI搭建所有项目框架\n2. 发布“不要过期”",
+      "result": "1. 完成\n2. 完成",
+      "analysis": "由于各AI工具资费变更，所以趁积分多的时候把AI该干的都干了\n发布过程还挺艰难，需要找时间整理经验"
+    },
+    {
+      "id": "wPCDumSNpI6Oml1ZoyYs6T",
+      "year": 2026,
+      "month": 9,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "bEafTA5nNmMY2WwU6bErhm",
+      "year": 2026,
+      "month": 10,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "更新“不要过期”的技术栈与分类功能",
+      "result": "重构完成但是未检验",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "58EhqKCf5MnHja0t4w5xPk",
+      "year": 2026,
+      "month": 11,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "更新“不要过期”的技术栈与分类功能",
+      "result": "开始验证",
+      "analysis": "目前连打开都成问题，且对技术栈完全不了解，需要学习，与AI修正同步进行"
+    },
+    {
+      "id": "edV2qiJFMQFphxe54o0BWX",
+      "year": 2026,
+      "month": 12,
+      "krId": "29mJwRY6HiFVPmRyHILGbu",
+      "goal": "更新“不要过期”的技术栈与分类功能",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "UPaa0v8e11Zps0QvxiOpyf",
+      "year": 2026,
+      "month": 1,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "/",
+      "result": "科一初学",
+      "analysis": "/"
+    },
+    {
+      "id": "cQQYZrd7HLpNT0wzvKAkQG",
+      "year": 2026,
+      "month": 2,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "/",
+      "result": "主观题练习",
+      "analysis": "/"
+    },
+    {
+      "id": "N9Qmjn0ECVy3yl9yAofwO4",
+      "year": 2026,
+      "month": 3,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "/",
+      "result": "科一考完",
+      "analysis": "/"
+    },
+    {
+      "id": "HnQVHc6q2B3H3hBEdadRH9",
+      "year": 2026,
+      "month": 4,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "/",
+      "result": "过两科",
+      "analysis": "科一科二通过"
+    },
+    {
+      "id": "rfCDDEaggBHNZzuVxZ5lnA",
+      "year": 2026,
+      "month": 5,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "/",
+      "result": "普通话考试",
+      "analysis": "/"
+    },
+    {
+      "id": "PZCVlwRPyY5DHQjdkSfjyE",
+      "year": 2026,
+      "month": 6,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "/",
+      "result": "每日一练+简答整理 50%",
+      "analysis": "每日一练没坚持"
+    },
+    {
+      "id": "zCgHpwd2kXFM2ElKLxUbZe",
+      "year": 2026,
+      "month": 7,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "WBiEpnXIqGwObPZJSyJYfo",
+      "year": 2026,
+      "month": 8,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "fOI2rNT5v0Xzb2LKSfLPnq",
+      "year": 2026,
+      "month": 9,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "参加科目二笔试",
+      "result": "成功赶上考试",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课，未复习"
+    },
+    {
+      "id": "IdAHLdALecv0atgUKWEncg",
+      "year": 2026,
+      "month": 10,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "查成绩",
+      "result": "没出结果",
+      "analysis": ""
+    },
+    {
+      "id": "rP8os6oH3uMU8oJJ80MWta",
+      "year": 2026,
+      "month": 11,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "查成绩",
+      "result": "失败",
+      "analysis": "每天进行每日一练做积累"
+    },
+    {
+      "id": "Ge585AeXr6Yk26baheai0Q",
+      "year": 2026,
+      "month": 12,
+      "krId": "KM6zurCibB2hG9IKn0DvaB",
+      "goal": "坚持每日一练",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "RSmoo2zGkiC4gdJhT82eZM",
+      "year": 2026,
+      "month": 1,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "DHcMrZJnnSyQzFdDxTBZvu",
+      "year": 2026,
+      "month": 2,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "gV9Z6uZSM7cNmgmnK3h0n6",
+      "year": 2026,
+      "month": 3,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "8mDYkXIb1msdPspZGHm6GT",
+      "year": 2026,
+      "month": 4,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "a6j8HE679X9lXn6nONGAbz",
+      "year": 2026,
+      "month": 5,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "lIIak34I2HSlUd3oCindx1",
+      "year": 2026,
+      "month": 6,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "uYo2qkMa62RmInhTOIXC6S",
+      "year": 2026,
+      "month": 7,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "7TtgV39CBNUooViFNE8zGa",
+      "year": 2026,
+      "month": 8,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "UWxIbrAGyVSSi4qXSV28Mh",
+      "year": 2026,
+      "month": 9,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "完成前两本书的备课",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "7KPCTqfAik4Do3qFPofyPy",
+      "year": 2026,
+      "month": 10,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "完成3本书备课+做近3年留考真题",
+      "result": "只完成了除微积分以外的部分",
+      "analysis": ""
+    },
+    {
+      "id": "IwkV231ersuTVnRZ8OhJ19",
+      "year": 2026,
+      "month": 11,
+      "krId": "P4OCUo17p43Hq0guTEKm0C",
+      "goal": "顺利结课，并提出教材优化建议",
+      "result": "完成",
+      "analysis": ""
+    },
+    {
+      "id": "VH60B6256PWo2MhRskPAlu",
+      "year": 2026,
+      "month": 1,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "5",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "pw8cZJmJXuMGHS2B2HjMnU",
+      "year": 2026,
+      "month": 2,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "4",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "x78Nu2E9EnmNgz2TevpC45",
+      "year": 2026,
+      "month": 3,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "4",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "pGv7n2QWfw7OiP31jcTN2z",
+      "year": 2026,
+      "month": 4,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "4",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "oSAxLAUdlNq7vOe6XXF7tk",
+      "year": 2026,
+      "month": 5,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "5",
+      "result": "0",
+      "analysis": "/"
+    },
+    {
+      "id": "Ak3wAVcx5InqWHkn1tWqCh",
+      "year": 2026,
+      "month": 6,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "4",
+      "result": "1",
+      "analysis": "/"
+    },
+    {
+      "id": "pZbZz33MWIvLpN5WxvcFik",
+      "year": 2026,
+      "month": 7,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "5",
+      "result": "10",
+      "analysis": "/"
+    },
+    {
+      "id": "2aQflbLYKWOujc9364fOLj",
+      "year": 2026,
+      "month": 8,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "4",
+      "result": "1",
+      "analysis": "/"
+    },
+    {
+      "id": "Y3KoVCAFV4JWdXquqEjwng",
+      "year": 2026,
+      "month": 9,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "4",
+      "result": "4",
+      "analysis": ""
+    },
+    {
+      "id": "oRIMpLHFbjQRJqHkoexyTV",
+      "year": 2026,
+      "month": 10,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "5",
+      "result": "0",
+      "analysis": "实在没空"
+    },
+    {
+      "id": "Jzpa86OMZZEhqgFEa2a5jJ",
+      "year": 2026,
+      "month": 11,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "4",
+      "result": "0",
+      "analysis": "实在没空"
+    },
+    {
+      "id": "P5EDvmfMe1oDPbA3QWdDZW",
+      "year": 2026,
+      "month": 12,
+      "krId": "hna9RoKxsg3u5Ik5PTRzrM",
+      "goal": "/",
+      "result": "",
+      "analysis": "取消。小红书氛围太差，不符合自己的价值观。"
+    },
+    {
+      "id": "OlX2kTCajJ25EajOKIz6Iz",
+      "year": 2026,
+      "month": 1,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "/",
+      "result": "确定形式",
+      "analysis": "/"
+    },
+    {
+      "id": "U35Dy8KV1ZaQHujW2Svh6e",
+      "year": 2026,
+      "month": 2,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "5hZTjJgeKfkpfcS8JJpZ7j",
+      "year": 2026,
+      "month": 3,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "/",
+      "result": "《剑》前史整理",
+      "analysis": "/"
+    },
+    {
+      "id": "R0H6XGbylQpPo2guEG18Bn",
+      "year": 2026,
+      "month": 4,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "/",
+      "result": "《剑》主线整理",
+      "analysis": "/"
+    },
+    {
+      "id": "PmPTY1wJLuEheSxI8I2tUU",
+      "year": 2026,
+      "month": 5,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "/",
+      "result": "×",
+      "analysis": "/"
+    },
+    {
+      "id": "rvLDUdM1t6gnFxGsmAiUPi",
+      "year": 2026,
+      "month": 6,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "/",
+      "result": "细纲未做",
+      "analysis": "/"
+    },
+    {
+      "id": "8iOwNbbE0O5Q3S3Yao96mS",
+      "year": 2026,
+      "month": 7,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "ugaWWfXL6IpEGpGKQTmXGF",
+      "year": 2026,
+      "month": 8,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "piRWvhND3rOd6gJHlKkF0n",
+      "year": 2026,
+      "month": 9,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "MW7Jg0sxxnJMDCV5Jfxpwd",
+      "year": 2026,
+      "month": 10,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "ayt5Vz41HCj8DXTEnf1FxT",
+      "year": 2026,
+      "month": 11,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "古代故事剧情大纲整理",
+      "result": "《剑》反派视角完成",
+      "analysis": ""
+    },
+    {
+      "id": "KWdHiIDlFqCVo51g6xsw40",
+      "year": 2026,
+      "month": 12,
+      "krId": "YbNZdJS1vnVGLRAZMZKSXD",
+      "goal": "古代故事剧情大纲整理",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "Lrlzig4syAy76o78gbdQUP",
+      "year": 2026,
+      "month": 1,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "256bBODZPiVezp8fBD80Tc",
+      "year": 2026,
+      "month": 2,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "E9YBbZT3LntOr6S4cBvI9Y",
+      "year": 2026,
+      "month": 3,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "EbsmAaSmfGeDFhA7gKba9s",
+      "year": 2026,
+      "month": 4,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "mHRILHboSkdTCB2YtKezK1",
+      "year": 2026,
+      "month": 5,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "4aswyzJa5ZefFtgT5qz2zh",
+      "year": 2026,
+      "month": 6,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "MrTDVhldD6LyC6s0NxMdoX",
+      "year": 2026,
+      "month": 7,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "/",
+      "result": "9",
+      "analysis": "/"
+    },
+    {
+      "id": "MMTEVaf5Pphp554dKMPWE1",
+      "year": 2026,
+      "month": 8,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "EWqbgzjaBEKFPkEPrsxInf",
+      "year": 2026,
+      "month": 9,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "8br2rmJnQw0z4rbtaGu9Zl",
+      "year": 2026,
+      "month": 10,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "saKcZYnzNb2xfRcqsMUA6T",
+      "year": 2026,
+      "month": 11,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "古代角色设定整理",
+      "result": "1",
+      "analysis": "《剑》的反派头。很多角色名字决定起来就很费时间，还需要与小说同步进行以免阻塞。"
+    },
+    {
+      "id": "9xSkpbTphVeRcb8BmYBGGT",
+      "year": 2026,
+      "month": 12,
+      "krId": "Krdoig6Sv7KnYUppqDAXIT",
+      "goal": "古代角色设定整理",
+      "result": "",
+      "analysis": ""
+    },
+    {
+      "id": "i5J0Ig81RHe339NrReYVNW",
+      "year": 2026,
+      "month": 1,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "p3TPIMXNxmsjmgyI483tvf",
+      "year": 2026,
+      "month": 2,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "pCH2EN7M5lVzXw8lmO2OL1",
+      "year": 2026,
+      "month": 3,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "htfSjYsrhtDXwLbNnASSUb",
+      "year": 2026,
+      "month": 4,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "YnheYJsEuRmH07uEX3gkpN",
+      "year": 2026,
+      "month": 5,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "AjUJGzP9OwszDPdKkZugqY",
+      "year": 2026,
+      "month": 6,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "/",
+      "result": "/",
+      "analysis": "/"
+    },
+    {
+      "id": "ZRsiT8QtTQUKUNpZRJgMkT",
+      "year": 2026,
+      "month": 7,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "/",
+      "result": "写完《龙约战队》第一章",
+      "analysis": "/"
+    },
+    {
+      "id": "zaqgdGRyxoeJNCcA4qfmiM",
+      "year": 2026,
+      "month": 8,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "JULgJVvhJsooE7GHNWjWTp",
+      "year": 2026,
+      "month": 9,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "0bPJIlPJIh9i1vefES540w",
+      "year": 2026,
+      "month": 10,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "暂缓",
+      "result": "/",
+      "analysis": "由于新东方临时调课，所以全部精力用来备课"
+    },
+    {
+      "id": "tLwD4BCPY5ldKxAoNBRSK2",
+      "year": 2026,
+      "month": 11,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "15日后开始周更2000字",
+      "result": "最后一周满足",
+      "analysis": "仅仅是角色设定，但包含反派视角举行线梳理，有利于小说创作"
+    },
+    {
+      "id": "HEO37cbIBmcc8Megh6kA4Q",
+      "year": 2026,
+      "month": 12,
+      "krId": "xuHhxm508vsysL5SiTJUbf",
+      "goal": "周更2000字",
+      "result": "",
+      "analysis": ""
+    }
+  ]
+}

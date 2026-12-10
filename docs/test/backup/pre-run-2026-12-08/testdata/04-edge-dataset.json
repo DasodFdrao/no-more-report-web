@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "defaultYear": 2026,
+  "years": [
+    2026
+  ],
+  "areas": [
+    {
+      "id": "area-work",
+      "name": "事业",
+      "icon": "mdi-briefcase-outline",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "area-health",
+      "name": "健康",
+      "icon": "mdi-heart-pulse",
+      "color": "#059669"
+    },
+    {
+      "id": "area-parenting",
+      "name": "育儿",
+      "icon": "mdi-baby-carriage",
+      "color": "#ea580c"
+    },
+    {
+      "id": "area-life",
+      "name": "生活",
+      "icon": "mdi-home-outline",
+      "color": "#db2777"
+    },
+    {
+      "id": "area-xss",
+      "name": "<img src=x onerror=alert(1)>",
+      "icon": "mdi-laptop",
+      "color": "#dc2626"
+    }
+  ],
+  "items": [
+    {
+      "id": "kr-e01",
+      "year": 2026,
+      "name": "<script>alert('xss')</script>",
+      "area": "事业",
+      "goalId": "O-E",
+      "goalName": "异常目标",
+      "krNo": "KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-e02",
+      "year": 2026,
+      "name": "边界长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长长文本",
+      "area": "事业",
+      "goalId": "O-E",
+      "goalName": "异常目标",
+      "krNo": "KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-e03",
+      "year": 2026,
+      "name": "数据-特殊字符KR",
+      "area": "健康",
+      "goalId": "O-E",
+      "goalName": "异常目标",
+      "krNo": "KR3",
+      "status": "进行中",
+      "progress": 40,
+      "monthlyReview": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-e01",
+      "no": "T-001",
+      "title": "<script>alert('task')</script>",
+      "project": "",
+      "projectCode": "",
+      "krId": "kr-e01",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "2026-12-08",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "t-e02",
+      "no": "T-002",
+      "title": "特殊字符 😀 \"引号\" <尖括号> & 符号",
+      "project": "",
+      "projectCode": "",
+      "krId": "kr-e03",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "2026-12-08",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "t-e03",
+      "no": "T-003",
+      "title": "异常循环规则任务",
+      "project": "",
+      "projectCode": "",
+      "krId": "kr-e03",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": "{broken",
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "t-e04",
+      "no": "T-004",
+      "title": "非法频率循环任务",
+      "project": "",
+      "projectCode": "",
+      "krId": "kr-e03",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": "{\"freq\": \"yearly\", \"weekdays\": [], \"day\": 99, \"interval\": 0, \"time\": \"99:99\"}",
+      "checklist": [],
+      "lastCompletedAt": ""
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r-e01",
+      "year": 2026,
+      "month": 3,
+      "krId": "kr-e01",
+      "goal": "<b>目标</b>",
+      "result": "<img src=x onerror=alert(1)>",
+      "analysis": "分析",
+      "nextGoal": ""
+    }
+  ]
+}

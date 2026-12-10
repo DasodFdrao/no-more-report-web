@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "defaultYear": 2026,
+  "years": [
+    2026
+  ],
+  "areas": [
+    {
+      "id": "area-work",
+      "name": "事业",
+      "icon": "mdi-briefcase-outline",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "area-health",
+      "name": "健康",
+      "icon": "mdi-heart-pulse",
+      "color": "#059669"
+    },
+    {
+      "id": "area-parenting",
+      "name": "育儿",
+      "icon": "mdi-baby-carriage",
+      "color": "#ea580c"
+    },
+    {
+      "id": "area-life",
+      "name": "生活",
+      "icon": "mdi-home-outline",
+      "color": "#db2777"
+    }
+  ],
+  "items": [
+    {
+      "id": "kr-b01",
+      "year": 2026,
+      "name": "边界-进行中KR01",
+      "area": "事业",
+      "goalId": "O-B",
+      "goalName": "边界目标",
+      "krNo": "KR1",
+      "status": "进行中",
+      "progress": 12,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b02",
+      "year": 2026,
+      "name": "边界-进行中KR02",
+      "area": "事业",
+      "goalId": "O-B",
+      "goalName": "边界目标",
+      "krNo": "KR2",
+      "status": "进行中",
+      "progress": 24,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b03",
+      "year": 2026,
+      "name": "边界-进行中KR03",
+      "area": "事业",
+      "goalId": "O-B",
+      "goalName": "边界目标",
+      "krNo": "KR3",
+      "status": "进行中",
+      "progress": 36,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b04",
+      "year": 2026,
+      "name": "边界-进行中KR04",
+      "area": "事业",
+      "goalId": "O-B",
+      "goalName": "边界目标",
+      "krNo": "KR4",
+      "status": "进行中",
+      "progress": 48,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b05",
+      "year": 2026,
+      "name": "边界-进行中KR05",
+      "area": "事业",
+      "goalId": "O-B",
+      "goalName": "边界目标",
+      "krNo": "KR5",
+      "status": "进行中",
+      "progress": 60,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b06",
+      "year": 2026,
+      "name": "边界-进行中KR06",
+      "area": "事业",
+      "goalId": "O-B",
+      "goalName": "边界目标",
+      "krNo": "KR6",
+      "status": "进行中",
+      "progress": 72,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b07",
+      "year": 2026,
+      "name": "边界-进行中KR07",
+      "area": "事业",
+      "goalId": "O-B",
+      "goalName": "边界目标",
+      "krNo": "KR7",
+      "status": "进行中",
+      "progress": 84,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b08",
+      "year": 2026,
+      "name": "边界-进行中KR08",
+      "area": "事业",
+      "goalId": "O-B",
+      "goalName": "边界目标",
+      "krNo": "KR8",
+      "status": "进行中",
+      "progress": 96,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b09",
+      "year": 2026,
+      "name": "边界-零进度KR",
+      "area": "健康",
+      "goalId": "",
+      "goalName": "",
+      "krNo": "KR9",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false
+    },
+    {
+      "id": "kr-b10",
+      "year": 2026,
+      "name": "边界-满进度KR",
+      "area": "健康",
+      "goalId": "",
+      "goalName": "",
+      "krNo": "KR10",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-b01",
+      "no": "T-016",
+      "title": "边界-无代号任务用于递增",
+      "project": "",
+      "projectCode": "",
+      "krId": "kr-b01",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "新建后应为 T-017",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "t-b02",
+      "no": "BXG-001",
+      "title": "边界-代号任务用于递增",
+      "project": "边界项目",
+      "projectCode": "BXG",
+      "krId": "kr-b02",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "新建 BXG 应为 BXG-002",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "t-b03",
+      "no": "T-018",
+      "title": "边界-高优先级任务",
+      "project": "",
+      "projectCode": "",
+      "krId": "kr-b03",
+      "status": "待开始",
+      "priority": "🌟🌟🌟🌟",
+      "dueDate": "2026-12-08",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "t-b04",
+      "no": "T-019",
+      "title": "边界-清单全完成",
+      "project": "",
+      "projectCode": "",
+      "krId": "kr-b04",
+      "status": "待开始",
+      "priority": "🌟🌟🌟",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "清单进度 100%",
+      "type": "专项任务",
+      "cycleRule": "",
+      "checklist": [
+        {
+          "text": "A",
+          "done": true
+        },
+        {
+          "text": "B",
+          "done": true
+        }
+      ],
+      "lastCompletedAt": ""
+    }
+  ],
+  "reviews": []
+}

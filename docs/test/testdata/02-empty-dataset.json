@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "defaultYear": 2026,
+  "years": [
+    2026
+  ],
+  "areas": [
+    {
+      "id": "area-work",
+      "name": "事业",
+      "icon": "mdi-briefcase-outline",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "area-health",
+      "name": "健康",
+      "icon": "mdi-heart-pulse",
+      "color": "#059669"
+    },
+    {
+      "id": "area-parenting",
+      "name": "育儿",
+      "icon": "mdi-baby-carriage",
+      "color": "#ea580c"
+    },
+    {
+      "id": "area-life",
+      "name": "生活",
+      "icon": "mdi-home-outline",
+      "color": "#db2777"
+    }
+  ],
+  "items": [],
+  "tasks": [],
+  "reviews": []
+}
