@@ -1,20 +1,171 @@
+// 实体类型与字段命名以 openspec/specs/data-model-persistence/spec.md 为唯一真源。
+
+export type KrStatus = '未开始' | '进行中' | '已完成' | '已取消'
+export type TaskStatus = '未开始' | '进行中' | '已完成' | '已取消'
+export type TaskType = '专项任务' | '循环任务'
+export type CycleFreq = 'daily' | 'weekly' | 'weekdays' | 'monthly' | 'every_n_days'
+
+export const KR_STATUSES: KrStatus[] = ['未开始', '进行中', '已完成', '已取消']
+export const TASK_STATUSES: TaskStatus[] = ['未开始', '进行中', '已完成', '已取消']
+export const TASK_TYPES: TaskType[] = ['专项任务', '循环任务']
+export const PRIORITIES = ['🌟', '🌟🌟', '🌟🌟🌟', '🌟🌟🌟🌟', '🌟🌟🌟🌟🌟'] as const
+export type Priority = (typeof PRIORITIES)[number]
+
 export interface Area {
   id: string
   name: string
+  letter: string
   icon: string
   color: string
 }
 
-// 卡片右上角三点菜单的一项；visible 为 false 时不渲染
-export interface CardMenuItem {
-  title: string
-  icon: string
-  action: () => void
-  color?: string
-  visible?: boolean
+export interface Goal {
+  id: string
+  year: number
+  areaId: string
+  code: string
+  name: string
 }
 
-// 新增领域时按现有数量依次分配，之后可在数据管理页更换
+export interface Project {
+  id: string
+  name: string
+  code: string
+}
+
+export interface Review {
+  id: string
+  year: number
+  month: number
+  goal: string
+  result: string
+  analysis: string
+  progress: number
+}
+
+export interface KeyResult {
+  id: string
+  year: number
+  name: string
+  goalId: string
+  code: string
+  status: KrStatus
+  progress: number
+  monthlyReview: boolean
+  reviews: Review[]
+}
+
+export interface CycleRule {
+  freq: CycleFreq
+  weekdays: number[]
+  days: number[]
+  interval: number
+  time: string
+}
+
+export interface ChecklistItem {
+  text: string
+  done: boolean
+}
+
+export interface Task {
+  id: string
+  code: string
+  title: string
+  projectId: string
+  krId: string
+  status: TaskStatus
+  progress: number
+  priority: string
+  // 循环任务的起算日（周期推算基准）；专项任务的到期日仍在 dueDate
+  startDate: string
+  dueDate: string
+  doneDate: string
+  note: string
+  type: TaskType
+  cycleRule: CycleRule | null
+  checklist: ChecklistItem[]
+  lastCompletedAt: string
+}
+
+export interface AppSnapshot {
+  dataVersion: number
+  defaultYear: number
+  years: number[]
+  areas: Area[]
+  goals: Goal[]
+  projects: Project[]
+  keyResults: KeyResult[]
+  tasks: Task[]
+}
+
+export interface TaskWithContext extends Task {
+  displayStatus: TaskStatus
+  areaId: string
+  area: string
+  krName: string
+  krCode: string
+  goalId: string
+  projectName: string
+  projectCode: string
+  checklistDone: number
+  checklistTotal: number
+  displayProgress: number
+}
+
+export interface AreaStat {
+  areaId: string
+  area: string
+  letter: string
+  color: string
+  total: number
+  done: number
+}
+
+export interface GoalGroup {
+  goalId: string
+  goalCode: string
+  goalName: string
+  areaId: string
+  area: string
+  color: string
+  keyResults: KeyResult[]
+}
+
+export interface DashboardSnapshot {
+  year: number
+  total: number
+  done: number
+  active: number
+  reviewPending: number
+  areaStats: AreaStat[]
+  goals: GoalGroup[]
+  // 每条关键结果的关联任务统计：总数与已完成数（okr-board 规格）
+  krTaskStats: Record<string, { total: number; done: number }>
+  taskTotal: number
+  taskDone: number
+}
+
+export interface BoardStats {
+  total: number
+  todo: number
+  doing: number
+  done: number
+  cancelled: number
+  overdue: number
+}
+
+export interface BoardSnapshot {
+  year: number
+  areas: Area[]
+  projects: Project[]
+  keyResults: KeyResult[]
+  tasks: TaskWithContext[]
+  stats: BoardStats
+  today: string
+}
+
+// 图标池与颜色池固定 20 项，不允许自定义（area-management 规格）。
 export const AREA_ICON_POOL = [
   'mdi-briefcase-outline',
   'mdi-heart-pulse',
@@ -27,7 +178,15 @@ export const AREA_ICON_POOL = [
   'mdi-palette',
   'mdi-account-group',
   'mdi-cash',
-  'mdi-airplane'
+  'mdi-airplane',
+  'mdi-food',
+  'mdi-cart-outline',
+  'mdi-music',
+  'mdi-gamepad-variant-outline',
+  'mdi-car-outline',
+  'mdi-camera-outline',
+  'mdi-school',
+  'mdi-timer-outline'
 ] as const
 
 export const AREA_COLOR_POOL = [
@@ -38,143 +197,19 @@ export const AREA_COLOR_POOL = [
   '#0891b2',
   '#7c3aed',
   '#ca8a04',
-  '#dc2626'
+  '#dc2626',
+  '#0d9488',
+  '#16a34a',
+  '#65a30d',
+  '#0284c7',
+  '#2563eb',
+  '#9333ea',
+  '#c026d3',
+  '#e11d48',
+  '#d97706',
+  '#a16207',
+  '#475569',
+  '#9a3412'
 ] as const
 
-export const DEFAULT_AREAS: Area[] = [
-  { id: 'area-work', name: '事业', icon: AREA_ICON_POOL[0], color: AREA_COLOR_POOL[0] },
-  { id: 'area-health', name: '健康', icon: AREA_ICON_POOL[1], color: AREA_COLOR_POOL[1] },
-  { id: 'area-parenting', name: '育儿', icon: AREA_ICON_POOL[2], color: AREA_COLOR_POOL[2] },
-  { id: 'area-life', name: '生活', icon: AREA_ICON_POOL[3], color: AREA_COLOR_POOL[3] }
-]
-
-export const KR_STATUSES = ['未开始', '进行中', '已完成', '已取消'] as const
-export const TASK_STATUSES = ['待开始', '进行中', '已完成', '已取消'] as const
-export const TASK_TYPES = ['专项任务', '循环任务'] as const
-export const PRIORITIES = ['🌟', '🌟🌟', '🌟🌟🌟', '🌟🌟🌟🌟', '🌟🌟🌟🌟🌟'] as const
-
-export type KrStatus = (typeof KR_STATUSES)[number]
-export type TaskStatus = (typeof TASK_STATUSES)[number]
-export type TaskType = (typeof TASK_TYPES)[number]
-export type CycleFreq = 'daily' | 'weekly' | 'weekdays' | 'monthly' | 'every_n_days'
-
-export interface CycleRule {
-  freq: CycleFreq
-  weekdays: number[]
-  day: number
-  interval: number
-  time: string
-}
-
-export interface ChecklistItem {
-  text: string
-  done: boolean
-}
-
-export interface Kr {
-  id: string
-  year: number
-  name: string
-  area: string
-  goalId: string
-  goalName: string
-  krNo: string
-  status: KrStatus
-  progress: number
-  monthlyReview: boolean
-}
-
-export interface Task {
-  id: string
-  no?: string
-  title: string
-  project: string
-  projectCode: string
-  krId: string
-  status: TaskStatus
-  priority: string
-  dueDate: string
-  doneDate: string
-  note: string
-  type: TaskType
-  cycleRule: string
-  checklist: ChecklistItem[]
-  lastCompletedAt?: string
-}
-
-export interface Review {
-  id: string
-  year: number
-  month: number
-  krId: string
-  goal: string
-  result: string
-  analysis: string
-  nextGoal: string
-}
-
-export interface OkrSnapshot {
-  schemaVersion: number
-  defaultYear: number
-  years: number[]
-  areas: Area[]
-  items: Kr[]
-  tasks: Task[]
-  reviews: Review[]
-}
-
-export interface AreaStat {
-  area: string
-  total: number
-  done: number
-  active: number
-  progress: number
-}
-
-export interface GoalGroup {
-  goalId: string
-  goalName: string
-  area: string
-  count: number
-  items: Kr[]
-}
-
-export interface DashboardSnapshot {
-  year: number
-  total: number
-  overall: number
-  done: number
-  active: number
-  reviewPending: number
-  areaStats: AreaStat[]
-  goals: GoalGroup[]
-  activeFocus: Kr[]
-  taskTotal: number
-  taskDone: number
-}
-
-export interface TaskWithContext extends Task {
-  displayStatus: TaskStatus
-  progress: number
-  area: string
-  krName: string
-  goalId: string
-  krNo: string
-}
-
-export interface BoardSnapshot {
-  year: number
-  areas: string[]
-  projects: string[]
-  krs: Kr[]
-  tasks: TaskWithContext[]
-  stats: {
-    total: number
-    todo: number
-    doing: number
-    done: number
-    cancelled: number
-    overdue: number
-  }
-  today: string
-}
+export const AREA_LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')

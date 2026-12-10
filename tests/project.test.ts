@@ -1,85 +1,115 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
 import { useOkrStore } from '@/stores/okr'
-import { extractProject, normalizeProjectCode } from '@/utils/project'
+import { findProjectByCode, nextTaskCode, withProjectCode } from '@/utils/project'
+import { isProjectCode } from '@/utils/validation'
+import type { Project, Task } from '@/types'
 
 beforeEach(() => {
   setActivePinia(createPinia())
 })
 
-describe('项目字段迁移', () => {
-  it('从标题前缀抽取项目名并去掉前缀', () => {
-    expect(extractProject('【别想过期】添加分类功能')).toEqual({ title: '添加分类功能', project: '别想过期' })
-    expect(extractProject('  普通任务  ')).toEqual({ title: '  普通任务  ', project: '' })
-    expect(extractProject('')).toEqual({ title: '', project: '' })
-  })
+function task(code: string): Task {
+  return {
+    id: code,
+    code,
+    title: code,
+    projectId: '',
+    krId: '',
+    status: '未开始',
+    progress: 0,
+    priority: '🌟🌟🌟',
+    startDate: '',
+    dueDate: '',
+    doneDate: '',
+    note: '',
+    type: '专项任务',
+    cycleRule: null,
+    checklist: [],
+    lastCompletedAt: ''
+  }
+}
 
-  it('代号只保留前三个大写字母', () => {
-    expect(normalizeProjectCode('bxg')).toBe('BXG')
-    expect(normalizeProjectCode('b-x g9')).toBe('BXG')
-    expect(normalizeProjectCode('ABCDE')).toBe('ABC')
-    expect(normalizeProjectCode('')).toBe('')
-  })
+const project: Project = { id: 'p1', name: '任务看板', code: 'ABC' }
 
-  it('导入旧备份时抽取项目名并清理标题', () => {
-    const store = useOkrStore()
-    const backup = store.exportSnapshot()
-    backup.tasks = [{
-      id: 'legacy-1',
-      no: 'T-999',
-      title: '【别想过期】旧任务',
-      krId: '',
-      status: '待开始',
-      priority: '🌟🌟🌟',
-      dueDate: '',
-      doneDate: '',
-      note: '',
-      type: '专项任务',
-      cycleRule: '',
-      checklist: []
-    }] as unknown as typeof backup.tasks
-    store.importSnapshot(backup)
-
-    expect(store.tasks[0].title).toBe('旧任务')
-    expect(store.tasks[0].project).toBe('别想过期')
-    expect(store.tasks[0].projectCode).toBe('')
-    expect(store.tasks[0].no).toBe('T-999')
+describe('项目代号校验', () => {
+  it('仅接受 2–3 位大写字母', () => {
+    expect(isProjectCode('AB')).toBe(true)
+    expect(isProjectCode('ABC')).toBe(true)
+    expect(isProjectCode('A')).toBe(false)
+    expect(isProjectCode('ABCD')).toBe(false)
+    expect(isProjectCode('ab')).toBe(false)
+    expect(isProjectCode('A1')).toBe(false)
   })
 })
 
-describe('项目任务编号', () => {
-  it('按项目代号独立递增，无代号任务仍用全局编号', () => {
-    const store = useOkrStore()
-    store.clearAll()
-    const plain = store.addTask({ title: '临时任务' })
-    const first = store.addTask({ title: '任务一', project: '别想过期', projectCode: 'bxg' })
-    const second = store.addTask({ title: '任务二', project: '别想过期', projectCode: 'BXG' })
-    const other = store.addTask({ title: '任务三', project: '世界观', projectCode: 'SJG' })
-
-    expect(plain.no).toBe('T-001')
-    expect(first.no).toBe('BXG-001')
-    expect(second.no).toBe('BXG-002')
-    expect(other.no).toBe('SJG-001')
+describe('任务编号', () => {
+  it('未关联项目使用 T- 前缀，序号补零至 3 位并取最大值加一', () => {
+    expect(nextTaskCode([], [], '')).toBe('T-001')
+    expect(nextTaskCode([task('T-001'), task('T-007'), task('ABC-003')], [], '')).toBe('T-008')
   })
 
-  it('编辑任务填入代号时补发项目编号，清空代号时回到全局编号', () => {
-    const store = useOkrStore()
-    store.clearAll()
-    const task = store.addTask({ title: '任务', no: 'T-001' })
-
-    store.updateTask(task.id, { project: '别想过期', projectCode: 'bqg' })
-    expect(store.tasks[0].no).toBe('BQG-001')
-
-    store.updateTask(task.id, { projectCode: '' })
-    expect(store.tasks[0].no).toBe('T-001')
+  it('关联项目时使用项目代号前缀，独立计数', () => {
+    const projects = [project]
+    expect(nextTaskCode([task('T-001')], projects, 'p1')).toBe('ABC-001')
+    expect(nextTaskCode([task('ABC-001'), task('ABC-004'), task('T-009')], projects, 'p1')).toBe('ABC-005')
   })
 
-  it('同项目已有编号时继续递增，不重复已有序号', () => {
+  it('项目代号变更只替换前缀、保留序号', () => {
+    expect(withProjectCode('ABC-012', 'DEV')).toBe('DEV-012')
+    expect(withProjectCode('T-003', 'DEV')).toBe('DEV-003')
+    expect(withProjectCode('', 'DEV')).toBe('DEV-001')
+  })
+
+  it('按代号查找项目', () => {
+    expect(findProjectByCode([project], 'ABC')?.id).toBe('p1')
+    expect(findProjectByCode([project], 'XYZ')).toBeUndefined()
+  })
+})
+
+describe('项目管理', () => {
+  it('新增项目校验名称唯一与代号格式/唯一', () => {
     const store = useOkrStore()
     store.clearAll()
-    store.addTask({ title: '已有', project: '别想过期', projectCode: 'BXG', no: 'BXG-003' })
-    const next = store.addTask({ title: '新增', project: '别想过期', projectCode: 'BXG' })
+    store.addProject({ name: '任务看板', code: 'ABC' })
+    expect(() => store.addProject({ name: '任务看板', code: 'DEF' })).toThrow('项目名称已存在')
+    expect(() => store.addProject({ name: '其他', code: 'A1' })).toThrow('项目代号需为 2–3 位大写字母')
+    expect(() => store.addProject({ name: '其他', code: 'ABC' })).toThrow('项目代号已存在')
+  })
 
-    expect(next.no).toBe('BXG-004')
+  it('项目有任务关联时禁止删除', () => {
+    const store = useOkrStore()
+    store.clearAll()
+    const used = store.addProject({ name: '任务看板', code: 'ABC' })
+    const empty = store.addProject({ name: '空项目', code: 'EMP' })
+    store.addTask({ title: '任务', projectId: used.id })
+    expect(() => store.deleteProject(used.id)).toThrow('仍有任务关联该项目')
+    expect(() => store.deleteProject(empty.id)).not.toThrow()
+  })
+
+  it('改项目代号时关联任务编号同步换前缀', () => {
+    const store = useOkrStore()
+    store.clearAll()
+    const used = store.addProject({ name: '任务看板', code: 'ABC' })
+    const created = store.addTask({ title: '任务', projectId: used.id })
+    store.updateProject(used.id, { code: 'DEV' })
+    expect(store.findTask(created.id)!.code).toBe('DEV-001')
+  })
+
+  it('任务改换项目时编号取新前缀下最大序号 + 1', () => {
+    const store = useOkrStore()
+    store.clearAll()
+    const first = store.addProject({ name: '任务看板', code: 'ABC' })
+    const second = store.addProject({ name: '需求看板', code: 'REQ' })
+    const moved = store.addTask({ title: '待转移', projectId: first.id })
+    // 新项目下已有最大序号 2
+    store.addTask({ title: '已有', projectId: second.id })
+    store.addTask({ title: '已有二', projectId: second.id })
+    store.updateTask(moved.id, { projectId: second.id })
+    expect(store.findTask(moved.id)!.code).toBe('REQ-003')
+
+    // 取消项目归属时回到 T- 前缀的全局序号
+    store.updateTask(moved.id, { projectId: '' })
+    expect(store.findTask(moved.id)!.code).toBe('T-001')
   })
 })

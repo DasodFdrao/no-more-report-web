@@ -1,0 +1,1684 @@
+{
+  "dataVersion": 1,
+  "defaultYear": 2026,
+  "years": [
+    2025,
+    2026,
+    2027,
+    2028
+  ],
+  "areas": [
+    {
+      "id": "area-work",
+      "name": "事业",
+      "letter": "W",
+      "icon": "mdi-briefcase-outline",
+      "color": "#4f46e5"
+    },
+    {
+      "id": "area-health",
+      "name": "健康",
+      "letter": "H",
+      "icon": "mdi-heart-pulse",
+      "color": "#059669"
+    },
+    {
+      "id": "area-learning",
+      "name": "学习",
+      "letter": "L",
+      "icon": "mdi-book-open-variant",
+      "color": "#0891b2"
+    },
+    {
+      "id": "area-life",
+      "name": "生活",
+      "letter": "F",
+      "icon": "mdi-home-outline",
+      "color": "#ea580c"
+    },
+    {
+      "id": "area-money",
+      "name": "财务",
+      "letter": "M",
+      "icon": "mdi-cash",
+      "color": "#ca8a04"
+    },
+    {
+      "id": "area-edu",
+      "name": "育儿",
+      "letter": "E",
+      "icon": "mdi-baby-carriage",
+      "color": "#db2777"
+    },
+    {
+      "id": "area-growth",
+      "name": "🌱 成长",
+      "letter": "G",
+      "icon": "mdi-sprout",
+      "color": "#0d9488"
+    },
+    {
+      "id": "area-empty",
+      "name": "待规划",
+      "letter": "Z",
+      "icon": "mdi-timer-outline",
+      "color": "#475569"
+    }
+  ],
+  "goals": [
+    {
+      "id": "goal-w1",
+      "year": 2026,
+      "areaId": "area-work",
+      "code": "O-W1",
+      "name": "完成年度核心产品"
+    },
+    {
+      "id": "goal-w2",
+      "year": 2026,
+      "areaId": "area-work",
+      "code": "O-W2",
+      "name": "提升交付与协作效率"
+    },
+    {
+      "id": "goal-h1",
+      "year": 2026,
+      "areaId": "area-health",
+      "code": "O-H1",
+      "name": "养成健康生活习惯"
+    },
+    {
+      "id": "goal-l1",
+      "year": 2026,
+      "areaId": "area-learning",
+      "code": "O-L1",
+      "name": "建立持续学习体系"
+    },
+    {
+      "id": "goal-f1",
+      "year": 2026,
+      "areaId": "area-life",
+      "code": "O-F1",
+      "name": "优化居家与家庭事务"
+    },
+    {
+      "id": "goal-m1",
+      "year": 2026,
+      "areaId": "area-money",
+      "code": "O-M1",
+      "name": "稳健管理个人财务"
+    },
+    {
+      "id": "goal-e1",
+      "year": 2026,
+      "areaId": "area-edu",
+      "code": "O-E1",
+      "name": "科学育儿与习惯养成"
+    },
+    {
+      "id": "goal-e2",
+      "year": 2026,
+      "areaId": "area-edu",
+      "code": "O-E2",
+      "name": "高质量亲子陪伴"
+    },
+    {
+      "id": "goal-e1-next",
+      "year": 2027,
+      "areaId": "area-edu",
+      "code": "O-E1",
+      "name": "入园年度准备"
+    },
+    {
+      "id": "goal-g1",
+      "year": 2026,
+      "areaId": "area-growth",
+      "code": "O-G1",
+      "name": "持续沉淀成长复盘"
+    },
+    {
+      "id": "goal-w1-prev",
+      "year": 2025,
+      "areaId": "area-work",
+      "code": "O-W1",
+      "name": "完成上一年度产品目标"
+    },
+    {
+      "id": "goal-h1-prev",
+      "year": 2025,
+      "areaId": "area-health",
+      "code": "O-H1",
+      "name": "保持规律运动作息"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-nme",
+      "name": "no-more-expiry",
+      "code": "NME"
+    },
+    {
+      "id": "proj-web",
+      "name": "工作台改版",
+      "code": "WEB"
+    },
+    {
+      "id": "proj-fit",
+      "name": "健身计划",
+      "code": "FIT"
+    },
+    {
+      "id": "proj-std",
+      "name": "学习成长",
+      "code": "STD"
+    },
+    {
+      "id": "proj-new",
+      "name": "待启动项目",
+      "code": "NEW"
+    }
+  ],
+  "keyResults": [
+    {
+      "id": "kr-w1-1",
+      "year": 2026,
+      "name": "发布 3 个应用",
+      "goalId": "goal-w1",
+      "code": "O-W1-KR1",
+      "status": "进行中",
+      "progress": 60,
+      "monthlyReview": true,
+      "reviews": [
+        {
+          "id": "rev-w1-1-p",
+          "year": 2026,
+          "month": 11,
+          "goal": "完成 11 月阶段目标",
+          "result": "完成第 2 个应用内测",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 40
+        },
+        {
+          "id": "rev-w1-1-c",
+          "year": 2026,
+          "month": 12,
+          "goal": "完成第 3 个应用发布",
+          "result": "第 3 个应用进入灰度",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 60
+        },
+        {
+          "id": "kr-w1-1-next-goal",
+          "year": 2027,
+          "month": 1,
+          "goal": "下月完成正式发布与复盘",
+          "result": "",
+          "analysis": "",
+          "progress": 60
+        }
+      ]
+    },
+    {
+      "id": "kr-w1-2",
+      "year": 2026,
+      "name": "完成年度技术方案",
+      "goalId": "goal-w1",
+      "code": "O-W1-KR2",
+      "status": "进行中",
+      "progress": 40,
+      "monthlyReview": true,
+      "reviews": [
+        {
+          "id": "rev-w1-2-c",
+          "year": 2026,
+          "month": 12,
+          "goal": "完成 12 月阶段目标",
+          "result": "完成架构评审",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 0
+        }
+      ]
+    },
+    {
+      "id": "kr-w2-1",
+      "year": 2026,
+      "name": "代码评审覆盖全部 PR",
+      "goalId": "goal-w2",
+      "code": "O-W2-KR1",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": true,
+      "reviews": [
+        {
+          "id": "rev-w2-1-p",
+          "year": 2026,
+          "month": 11,
+          "goal": "完成 11 月阶段目标",
+          "result": "评审覆盖率 90%",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 90
+        },
+        {
+          "id": "rev-w2-1-c",
+          "year": 2026,
+          "month": 12,
+          "goal": "保持全量评审",
+          "result": "评审覆盖率 100%",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 100
+        },
+        {
+          "id": "kr-w2-1-next-goal",
+          "year": 2027,
+          "month": 1,
+          "goal": "维持规范",
+          "result": "",
+          "analysis": "",
+          "progress": 100
+        }
+      ]
+    },
+    {
+      "id": "kr-w2-2",
+      "year": 2026,
+      "name": "自动化测试覆盖率达标",
+      "goalId": "goal-w2",
+      "code": "O-W2-KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-h1-1",
+      "year": 2026,
+      "name": "体重降至 70kg",
+      "goalId": "goal-h1",
+      "code": "O-H1-KR1",
+      "status": "进行中",
+      "progress": 35,
+      "monthlyReview": false,
+      "reviews": [
+        {
+          "id": "rev-h1-1-p",
+          "year": 2026,
+          "month": 11,
+          "goal": "完成 11 月阶段目标",
+          "result": "下降 1.5kg",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 20
+        }
+      ]
+    },
+    {
+      "id": "kr-h1-2",
+      "year": 2026,
+      "name": "每周运动 3 次",
+      "goalId": "goal-h1",
+      "code": "O-H1-KR2",
+      "status": "进行中",
+      "progress": 50,
+      "monthlyReview": false,
+      "reviews": [
+        {
+          "id": "rev-h1-2-p",
+          "year": 2026,
+          "month": 11,
+          "goal": "完成 11 月阶段目标",
+          "result": "平均每周 2.5 次",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 35
+        }
+      ]
+    },
+    {
+      "id": "kr-l1-1",
+      "year": 2026,
+      "name": "读完 12 本书",
+      "goalId": "goal-l1",
+      "code": "O-L1-KR1",
+      "status": "进行中",
+      "progress": 25,
+      "monthlyReview": false,
+      "reviews": [
+        {
+          "id": "rev-l1-1-p",
+          "year": 2026,
+          "month": 11,
+          "goal": "完成 11 月阶段目标",
+          "result": "读完 3 本",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 15
+        }
+      ]
+    },
+    {
+      "id": "kr-l1-2",
+      "year": 2026,
+      "name": "完成 Flutter 进阶课程",
+      "goalId": "goal-l1",
+      "code": "O-L1-KR2",
+      "status": "已取消",
+      "progress": 10,
+      "monthlyReview": false,
+      "reviews": [
+        {
+          "id": "rev-l1-2-p",
+          "year": 2026,
+          "month": 11,
+          "goal": "完成 11 月阶段目标",
+          "result": "完成 2 章",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 10
+        }
+      ]
+    },
+    {
+      "id": "kr-f1-1",
+      "year": 2026,
+      "name": "每月整理一次居家收纳",
+      "goalId": "goal-f1",
+      "code": "O-F1-KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-f1-2",
+      "year": 2026,
+      "name": "完成家庭年度体检",
+      "goalId": "goal-f1",
+      "code": "O-F1-KR2",
+      "status": "进行中",
+      "progress": 20,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-m1-1",
+      "year": 2026,
+      "name": "建立月度收支台账",
+      "goalId": "goal-m1",
+      "code": "O-M1-KR1",
+      "status": "进行中",
+      "progress": 75,
+      "monthlyReview": true,
+      "reviews": [
+        {
+          "id": "rev-m1-1-c",
+          "year": 2026,
+          "month": 12,
+          "goal": "完成 12 月阶段目标",
+          "result": "连续 9 个月记账",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 75
+        },
+        {
+          "id": "kr-m1-1-next-goal",
+          "year": 2027,
+          "month": 1,
+          "goal": "补齐年度汇总",
+          "result": "",
+          "analysis": "",
+          "progress": 75
+        }
+      ]
+    },
+    {
+      "id": "kr-m1-2",
+      "year": 2026,
+      "name": "应急储备金达标",
+      "goalId": "goal-m1",
+      "code": "O-M1-KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-e1-1",
+      "year": 2026,
+      "name": "读完 6 本育儿书",
+      "goalId": "goal-e1",
+      "code": "O-E1-KR1",
+      "status": "进行中",
+      "progress": 30,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-e1-2",
+      "year": 2026,
+      "name": "建立规律作息",
+      "goalId": "goal-e1",
+      "code": "O-E1-KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-e2-1",
+      "year": 2026,
+      "name": "每周亲子活动 1 次",
+      "goalId": "goal-e2",
+      "code": "O-E2-KR1",
+      "status": "进行中",
+      "progress": 50,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-e1-next",
+      "year": 2027,
+      "name": "完成入园材料准备",
+      "goalId": "goal-e1-next",
+      "code": "O-E1-KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-g1-1",
+      "year": 2026,
+      "name": "沉淀月度成长复盘",
+      "goalId": "goal-g1",
+      "code": "O-G1-KR1",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-g1-long",
+      "year": 2026,
+      "name": "超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试超长关键结果名称测试",
+      "goalId": "goal-g1",
+      "code": "O-G1-KR2",
+      "status": "未开始",
+      "progress": 0,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-w1-prev-1",
+      "year": 2025,
+      "name": "上线 2 个应用",
+      "goalId": "goal-w1-prev",
+      "code": "O-W1-KR1",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": false,
+      "reviews": [
+        {
+          "id": "rev-w1-prev-11",
+          "year": 2025,
+          "month": 11,
+          "goal": "完成 11 月阶段目标",
+          "result": "完成第 2 个应用内测",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 85
+        },
+        {
+          "id": "rev-w1-prev-12",
+          "year": 2025,
+          "month": 12,
+          "goal": "完成 12 月阶段目标",
+          "result": "全部正式上线",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 100
+        }
+      ]
+    },
+    {
+      "id": "kr-w1-prev-2",
+      "year": 2025,
+      "name": "完成架构升级",
+      "goalId": "goal-w1-prev",
+      "code": "O-W1-KR2",
+      "status": "已完成",
+      "progress": 100,
+      "monthlyReview": false,
+      "reviews": []
+    },
+    {
+      "id": "kr-h1-prev-1",
+      "year": 2025,
+      "name": "每周跑步 2 次",
+      "goalId": "goal-h1-prev",
+      "code": "O-H1-KR1",
+      "status": "进行中",
+      "progress": 60,
+      "monthlyReview": false,
+      "reviews": [
+        {
+          "id": "rev-h1-prev-12",
+          "year": 2025,
+          "month": 12,
+          "goal": "完成 12 月阶段目标",
+          "result": "全年累计 90 次",
+          "analysis": "按计划推进，无明显阻塞",
+          "progress": 60
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-focus-sp-01",
+      "code": "NME-001",
+      "title": "修复发布阻塞的登录缺陷",
+      "projectId": "proj-nme",
+      "krId": "kr-w1-1",
+      "status": "进行中",
+      "progress": 33,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-17",
+      "doneDate": "",
+      "note": "阻塞发版，最高优先级",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "定位根因",
+          "done": true
+        },
+        {
+          "text": "提交修复",
+          "done": false
+        },
+        {
+          "text": "回归验证",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-02",
+      "code": "WEB-001",
+      "title": "补齐工作台接口文档",
+      "projectId": "proj-web",
+      "krId": "kr-w1-2",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-19",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "整理字段表",
+          "done": false
+        },
+        {
+          "text": "补充异常码",
+          "done": false
+        },
+        {
+          "text": "评审定稿",
+          "done": false
+        },
+        {
+          "text": "归档",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-03",
+      "code": "T-001",
+      "title": "确认体检报告异常指标",
+      "projectId": "",
+      "krId": "kr-h1-1",
+      "status": "进行中",
+      "progress": 40,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-21",
+      "doneDate": "",
+      "note": "需预约复查",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-04",
+      "code": "STD-001",
+      "title": "核对上月账单分类",
+      "projectId": "proj-std",
+      "krId": "kr-m1-1",
+      "status": "未开始",
+      "progress": 100,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-22",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "导出流水",
+          "done": true
+        },
+        {
+          "text": "核对分类",
+          "done": true
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-05",
+      "code": "T-002",
+      "title": "提交季度报销单据",
+      "projectId": "",
+      "krId": "",
+      "status": "进行中",
+      "progress": 67,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-23",
+      "doneDate": "",
+      "note": "已逾期 1 天",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "收集发票",
+          "done": true
+        },
+        {
+          "text": "填写表单",
+          "done": true
+        },
+        {
+          "text": "提交审批",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-06",
+      "code": "NME-002",
+      "title": "完成应用灰度发布",
+      "projectId": "proj-nme",
+      "krId": "kr-w1-1",
+      "status": "未开始",
+      "progress": 25,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "构建产物",
+          "done": true
+        },
+        {
+          "text": "灰度 10%",
+          "done": false
+        },
+        {
+          "text": "观察日志",
+          "done": false
+        },
+        {
+          "text": "全量发布",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-07",
+      "code": "WEB-002",
+      "title": "重构数据导入校验模块",
+      "projectId": "proj-web",
+      "krId": "kr-w1-2",
+      "status": "进行中",
+      "progress": 40,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "拆分校验函数",
+          "done": true
+        },
+        {
+          "text": "补充边界用例",
+          "done": true
+        },
+        {
+          "text": "联调导入页",
+          "done": false
+        },
+        {
+          "text": "代码评审",
+          "done": false
+        },
+        {
+          "text": "合入主干",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-08",
+      "code": "FIT-001",
+      "title": "完成力量训练下肢组",
+      "projectId": "proj-fit",
+      "krId": "kr-h1-2",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "热身",
+          "done": false
+        },
+        {
+          "text": "深蹲 4 组",
+          "done": false
+        },
+        {
+          "text": "拉伸",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-09",
+      "code": "STD-002",
+      "title": "撰写技术分享提纲",
+      "projectId": "proj-std",
+      "krId": "kr-l1-1",
+      "status": "进行中",
+      "progress": 70,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "本周内完成初稿",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-10",
+      "code": "T-003",
+      "title": "整理书桌与文件柜",
+      "projectId": "",
+      "krId": "kr-f1-1",
+      "status": "未开始",
+      "progress": 50,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "清空桌面",
+          "done": true
+        },
+        {
+          "text": "归类纸质文件",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-11",
+      "code": "T-004",
+      "title": "更新应急储备金计划",
+      "projectId": "",
+      "krId": "kr-m1-2",
+      "status": "进行中",
+      "progress": 15,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-12",
+      "code": "T-005",
+      "title": "回复客户反馈邮件",
+      "projectId": "",
+      "krId": "",
+      "status": "未开始",
+      "progress": 33,
+      "priority": "🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "汇总问题",
+          "done": true
+        },
+        {
+          "text": "撰写回复",
+          "done": false
+        },
+        {
+          "text": "确认发送",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-13",
+      "code": "T-006",
+      "title": "预约家庭年度体检",
+      "projectId": "",
+      "krId": "kr-f1-2",
+      "status": "进行中",
+      "progress": 80,
+      "priority": "🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-14",
+      "code": "WEB-003",
+      "title": "补充循环任务自动化用例",
+      "projectId": "proj-web",
+      "krId": "kr-w2-2",
+      "status": "进行中",
+      "progress": 50,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "高优先级且无逾期",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "梳理频率矩阵",
+          "done": true
+        },
+        {
+          "text": "编写断言",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-15",
+      "code": "FIT-002",
+      "title": "记录今日饮食与体重",
+      "projectId": "proj-fit",
+      "krId": "kr-h1-1",
+      "status": "未开始",
+      "progress": 50,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "晨起称重",
+          "done": true
+        },
+        {
+          "text": "午餐记录",
+          "done": true
+        },
+        {
+          "text": "晚餐记录",
+          "done": false
+        },
+        {
+          "text": "汇总",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-16",
+      "code": "STD-003",
+      "title": "整理读书笔记",
+      "projectId": "proj-std",
+      "krId": "kr-l1-1",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "摘录金句",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-17",
+      "code": "NME-003",
+      "title": "同步项目里程碑给团队",
+      "projectId": "proj-nme",
+      "krId": "",
+      "status": "进行中",
+      "progress": 10,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "有项目无关键结果",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-sp-18",
+      "code": "T-007",
+      "title": "核对月度预算执行",
+      "projectId": "",
+      "krId": "kr-m1-1",
+      "status": "未开始",
+      "progress": 100,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "有关键结果无项目",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "统计支出",
+          "done": true
+        },
+        {
+          "text": "对比预算",
+          "done": true
+        },
+        {
+          "text": "标记超支",
+          "done": true
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-cy-01",
+      "code": "T-008",
+      "title": "每天喝水 2L",
+      "projectId": "",
+      "krId": "",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "2026-10-25",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "daily",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-cy-02",
+      "code": "FIT-003",
+      "title": "每日 30 分钟运动",
+      "projectId": "proj-fit",
+      "krId": "kr-h1-2",
+      "status": "进行中",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "2026-11-24",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "daily",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-cy-03",
+      "code": "NME-004",
+      "title": "晨间站会与任务确认",
+      "projectId": "proj-nme",
+      "krId": "kr-w1-1",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "2026-11-14",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "weekdays",
+        "weekdays": [
+          4
+        ],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-cy-04",
+      "code": "T-009",
+      "title": "整理今日待办清单",
+      "projectId": "",
+      "krId": "",
+      "status": "进行中",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "2026-12-04",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "weekdays",
+        "weekdays": [
+          4
+        ],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-cy-05",
+      "code": "T-010",
+      "title": "每周居家整理",
+      "projectId": "",
+      "krId": "kr-f1-1",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "2026-11-24",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "weekly",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-cy-06",
+      "code": "STD-004",
+      "title": "每周技术复盘",
+      "projectId": "proj-std",
+      "krId": "kr-l1-1",
+      "status": "进行中",
+      "progress": 0,
+      "priority": "🌟🌟",
+      "startDate": "2026-11-24",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "weekly",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": "2026-12-14"
+    },
+    {
+      "id": "task-focus-cy-07",
+      "code": "T-011",
+      "title": "月度收支核对",
+      "projectId": "",
+      "krId": "kr-m1-1",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "2026-11-14",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "monthly",
+        "weekdays": [],
+        "days": [
+          24
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-focus-cy-08",
+      "code": "T-012",
+      "title": "每两天背 20 个单词",
+      "projectId": "",
+      "krId": "",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "2026-12-18",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "every_n_days",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 2,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-01",
+      "code": "WEB-004",
+      "title": "准备下周版本发布清单",
+      "projectId": "proj-web",
+      "krId": "kr-w1-2",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-25",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-02",
+      "code": "FIT-004",
+      "title": "安排周末长跑",
+      "projectId": "proj-fit",
+      "krId": "kr-h1-2",
+      "status": "进行中",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-26",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-03",
+      "code": "STD-005",
+      "title": "阅读 Flutter 源码笔记",
+      "projectId": "proj-std",
+      "krId": "kr-l1-1",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-31",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-04",
+      "code": "T-013",
+      "title": "整理家庭相册",
+      "projectId": "",
+      "krId": "kr-f1-2",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-05",
+      "code": "T-014",
+      "title": "梳理长期职业方向",
+      "projectId": "",
+      "krId": "",
+      "status": "进行中",
+      "progress": 30,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-06",
+      "code": "NME-005",
+      "title": "提交上一版应用审核",
+      "projectId": "proj-nme",
+      "krId": "kr-w1-1",
+      "status": "已完成",
+      "progress": 100,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "2026-12-24",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "打包",
+          "done": true
+        },
+        {
+          "text": "上传",
+          "done": true
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-07",
+      "code": "FIT-005",
+      "title": "完成月度力量训练计划",
+      "projectId": "proj-fit",
+      "krId": "kr-h1-2",
+      "status": "已完成",
+      "progress": 100,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-22",
+      "doneDate": "2026-12-22",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-08",
+      "code": "WEB-005",
+      "title": "暂停旧版埋点改造",
+      "projectId": "proj-web",
+      "krId": "kr-w2-2",
+      "status": "已取消",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-24",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-09",
+      "code": "T-015",
+      "title": "取消的纸质订阅",
+      "projectId": "",
+      "krId": "",
+      "status": "已取消",
+      "progress": 0,
+      "priority": "🌟🌟",
+      "startDate": "",
+      "dueDate": "2026-12-21",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-10",
+      "code": "T-016",
+      "title": "每月月中大扫除",
+      "projectId": "",
+      "krId": "kr-f1-1",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "2026-11-14",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "monthly",
+        "weekdays": [],
+        "days": [
+          25
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-11",
+      "code": "T-017",
+      "title": "每三天检查冰箱食材",
+      "projectId": "",
+      "krId": "",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "2026-12-23",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "every_n_days",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 3,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-12",
+      "code": "T-018",
+      "title": "今日已完成打卡",
+      "projectId": "",
+      "krId": "",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "2026-12-14",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "daily",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": "2026-12-24"
+    },
+    {
+      "id": "task-excl-13",
+      "code": "T-019",
+      "title": "下周启动的晨读",
+      "projectId": "",
+      "krId": "",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "2026-12-27",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "daily",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-excl-14",
+      "code": "T-020",
+      "title": "本周已提交的周报",
+      "projectId": "",
+      "krId": "kr-l1-1",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "2026-11-24",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "",
+      "type": "循环任务",
+      "cycleRule": {
+        "freq": "weekly",
+        "weekdays": [],
+        "days": [
+          1
+        ],
+        "interval": 1,
+        "time": ""
+      },
+      "checklist": [],
+      "lastCompletedAt": "2026-12-21"
+    },
+    {
+      "id": "task-excl-15",
+      "code": "T-021",
+      "title": "处理下月会议室预订",
+      "projectId": "",
+      "krId": "",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟",
+      "startDate": "",
+      "dueDate": "2026-12-27",
+      "doneDate": "",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "确认日程",
+          "done": false
+        },
+        {
+          "text": "发送邀约",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-prev-01",
+      "code": "NME-006",
+      "title": "上线上一年度第二个应用",
+      "projectId": "proj-nme",
+      "krId": "kr-w1-prev-1",
+      "status": "已完成",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2025-12-18",
+      "doneDate": "2025-12-18",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-prev-02",
+      "code": "T-022",
+      "title": "完成上一年度数据库迁移",
+      "projectId": "",
+      "krId": "kr-w1-prev-2",
+      "status": "已完成",
+      "progress": 0,
+      "priority": "🌟🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "2025-12-25",
+      "doneDate": "2025-12-25",
+      "note": "",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-sec-long",
+      "code": "T-023",
+      "title": "超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试超长标题压力测试",
+      "projectId": "",
+      "krId": "kr-g1-long",
+      "status": "未开始",
+      "progress": 0,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "导入态压力数据：验证卡片在 500 字符标题下不破版（SEC-004）",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [],
+      "lastCompletedAt": ""
+    },
+    {
+      "id": "task-sec-emoji",
+      "code": "T-024",
+      "title": "🌱 成长打卡：整理本月收获",
+      "projectId": "",
+      "krId": "kr-g1-1",
+      "status": "未开始",
+      "progress": 50,
+      "priority": "🌟🌟🌟",
+      "startDate": "",
+      "dueDate": "",
+      "doneDate": "",
+      "note": "含 emoji 与中文，验证正常保存与显示（SEC-005）",
+      "type": "专项任务",
+      "cycleRule": null,
+      "checklist": [
+        {
+          "text": "写总结",
+          "done": true
+        },
+        {
+          "text": "列下月计划",
+          "done": false
+        }
+      ],
+      "lastCompletedAt": ""
+    }
+  ]
+}

@@ -3,6 +3,32 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "description": "本地优先的个人 OKR / 目标 / 项目 / 任务与月度复盘工作台，数据存于浏览器 localStorage，无需后端",
+  "license": "MIT",
+  "author": "wushuangmei",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DasodFdrao/no-more-report-web.git"
+  },
+  "homepage": "https://github.com/DasodFdrao/no-more-report-web#readme",
+  "bugs": {
+    "url": "https://github.com/DasodFdrao/no-more-report-web/issues"
+  },
+  "keywords": [
+    "dashboard",
+    "okr",
+    "goals",
+    "task-board",
+    "monthly-review",
+    "vue3",
+    "pinia",
+    "vuetify",
+    "local-first"
+  ],
+  "engines": {
+    "node": ">=20.19.0",
+    "pnpm": ">=11.13.0"
+  },
   "packageManager": "pnpm@11.13.0",
   "scripts": {
     "dev": "vite",

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useRoute, useRouter } from 'vue-router'
 
@@ -8,14 +8,26 @@ const router = useRouter()
 const { t } = useI18n()
 const drawerRail = ref(false)
 
-const activeTab = computed(() => {
-  const name = String(route.name || 'dashboard')
-  return ['focus', 'tasks', 'dashboard', 'data'].includes(name) ? name : 'focus'
-})
+const tabs = [
+  { value: 'focus', title: 'nav.focus', icon: 'mdi-white-balance-sunny' },
+  { value: 'task', title: 'nav.task', icon: 'mdi-checkbox-marked-circle-outline' },
+  { value: 'okr', title: 'nav.okr', icon: 'mdi-target' },
+  { value: 'data', title: 'nav.data', icon: 'mdi-database-cog-outline' }
+]
+const validTabs = tabs.map((tab) => tab.value)
+
+const activeTab = computed(() => (validTabs.includes(String(route.name)) ? String(route.name) : 'focus'))
+
+// 浏览器标签页显示当前页面中文标题
+watch(
+  () => route.meta.title,
+  (title) => { document.title = title ? String(title) : t('app.title') },
+  { immediate: true }
+)
 
 function goTab(value: unknown): void {
   const tab = String(value)
-  if (['focus', 'tasks', 'dashboard', 'data'].includes(tab)) router.push({ name: tab })
+  if (validTabs.includes(tab)) router.push({ name: tab })
 }
 </script>
 
@@ -39,8 +51,8 @@ function goTab(value: unknown): void {
     >
       <v-list nav>
         <v-list-item :title="t('nav.focus')" prepend-icon="mdi-white-balance-sunny" to="/focus" />
-        <v-list-item :title="t('nav.tasks')" prepend-icon="mdi-checkbox-marked-circle-outline" to="/tasks" />
-        <v-list-item :title="t('nav.dashboard')" prepend-icon="mdi-target" to="/dashboard" />
+        <v-list-item :title="t('nav.task')" prepend-icon="mdi-checkbox-marked-circle-outline" to="/task" />
+        <v-list-item :title="t('nav.okr')" prepend-icon="mdi-target" to="/okr" />
         <v-list-item :title="t('nav.data')" prepend-icon="mdi-database-cog-outline" to="/data" />
       </v-list>
       <template #append>
@@ -65,10 +77,7 @@ function goTab(value: unknown): void {
     <v-main>
       <v-container fluid class="pa-0">
         <v-tabs :model-value="activeTab" color="primary" class="d-flex d-md-none" @update:model-value="goTab">
-          <v-tab value="focus">{{ t('tab.focus') }}</v-tab>
-          <v-tab value="tasks">{{ t('tab.tasks') }}</v-tab>
-          <v-tab value="dashboard">{{ t('tab.dashboard') }}</v-tab>
-          <v-tab value="data">{{ t('tab.data') }}</v-tab>
+          <v-tab v-for="tab in tabs" :key="tab.value" :value="tab.value">{{ t(tab.title) }}</v-tab>
         </v-tabs>
         <router-view />
       </v-container>

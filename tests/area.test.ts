@@ -1,82 +1,81 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
+import { AREA_COLOR_POOL, AREA_ICON_POOL } from '@/types'
 import { useOkrStore } from '@/stores/okr'
-import { DEFAULT_AREAS } from '@/types'
+import { isAreaLetter } from '@/utils/validation'
 
 beforeEach(() => {
   setActivePinia(createPinia())
 })
 
-describe('custom areas', () => {
-  it('starts with the default areas and keeps their icon and color', () => {
-    const store = useOkrStore()
-    expect(store.areas.map((area) => area.name)).toEqual(DEFAULT_AREAS.map((area) => area.name))
-    expect(store.areas.every((area) => area.icon && area.color)).toBe(true)
+// 空领域状态：clearAll 会保留领域，这里用合法空快照导入得到干净起点
+function emptyStore() {
+  const store = useOkrStore()
+  store.importSnapshot({
+    dataVersion: 1,
+    defaultYear: 2026,
+    years: [2026],
+    areas: [],
+    goals: [],
+    projects: [],
+    keyResults: [],
+    tasks: []
+  })
+  return store
+}
+
+describe('领域代号与图标颜色池', () => {
+  it('代号仅接受 A–Z 单个大写字母', () => {
+    expect(isAreaLetter('A')).toBe(true)
+    expect(isAreaLetter('Z')).toBe(true)
+    expect(isAreaLetter('a')).toBe(false)
+    expect(isAreaLetter('AB')).toBe(false)
+    expect(isAreaLetter('')).toBe(false)
   })
 
-  it('adds an area with an auto-assigned icon and color, rejecting duplicates', () => {
-    const store = useOkrStore()
-    const area = store.addArea('学习')
-    expect(area.name).toBe('学习')
-    expect(area.icon).toBeTruthy()
-    expect(area.color).toMatch(/^#[0-9a-f]{6}$/i)
-    expect(() => store.addArea('  学习  ')).toThrow()
+  it('图标池与颜色池各固定 20 项', () => {
+    expect(AREA_ICON_POOL).toHaveLength(20)
+    expect(AREA_COLOR_POOL).toHaveLength(20)
+  })
+})
+
+describe('领域管理', () => {
+  it('新增领域缺省使用池内首项图标与颜色', () => {
+    const store = emptyStore()
+    const area = store.addArea({ name: '事业', letter: 'W', icon: '', color: '' })
+    expect(area.icon).toBe(AREA_ICON_POOL[0])
+    expect(area.color).toBe(AREA_COLOR_POOL[0])
+    expect(store.areas).toHaveLength(1)
   })
 
-  it('renames an area and migrates KRs that used the old name', () => {
-    const store = useOkrStore()
-    const kr = store.addKr({ name: '测试 KR', area: '事业' })
-    const area = store.areas.find((item) => item.name === '事业')!
-    store.renameArea(area.id, '主业')
-
-    expect(store.items.find((item) => item.id === kr.id)?.area).toBe('主业')
-    expect(store.areas.map((item) => item.name)).toContain('主业')
-    expect(store.areas.map((item) => item.name)).not.toContain('事业')
+  it('名称与代号校验：空白、重复、非法代号均拒绝', () => {
+    const store = emptyStore()
+    store.addArea({ name: '事业', letter: 'W', icon: AREA_ICON_POOL[0], color: AREA_COLOR_POOL[0] })
+    expect(() => store.addArea({ name: '  ', letter: 'H', icon: '', color: '' })).toThrow('领域名称不能为空')
+    expect(() => store.addArea({ name: '事业', letter: 'H', icon: '', color: '' })).toThrow('领域名称已存在')
+    expect(() => store.addArea({ name: '健康', letter: 'h', icon: '', color: '' })).toThrow('请选择 A–Z 的编号代号')
+    expect(() => store.addArea({ name: '健康', letter: 'W', icon: '', color: '' })).toThrow('编号代号已存在')
   })
 
-  it('refuses to delete an area still used by a KR', () => {
-    const store = useOkrStore()
-    store.addKr({ name: '测试 KR', area: '健康' })
-    const area = store.areas.find((item) => item.name === '健康')!
-    expect(() => store.deleteArea(area.id)).toThrow()
-    expect(store.areas.map((item) => item.name)).toContain('健康')
+  it('改代号级联重算目标与关键结果编号，改名不影响编号', () => {
+    const store = emptyStore()
+    const area = store.addArea({ name: '事业', letter: 'W', icon: '', color: '' })
+    const goal = store.addGoal({ name: '目标', areaId: area.id, year: 2026 })
+    const kr = store.addKeyResult({ name: '关键结果', goalId: goal.id, year: 2026 })
+    store.updateArea(area.id, { name: '工作' })
+    expect(store.findGoal(goal.id)!.code).toBe('O-W1')
+    store.updateArea(area.id, { letter: 'C' })
+    expect(store.findGoal(goal.id)!.code).toBe('O-C1')
+    expect(store.findKeyResult(kr.id)!.code).toBe('O-C1-KR1')
   })
 
-  it('deletes an unused area and allows changing its icon and color', () => {
-    const store = useOkrStore()
-    const area = store.addArea('旅行')
-    store.updateArea(area.id, { icon: 'mdi-airplane', color: '#123456' })
-    expect(store.areas.find((item) => item.id === area.id)).toMatchObject({
-      icon: 'mdi-airplane',
-      color: '#123456'
-    })
-
+  it('领域被目标引用时禁止删除，移除目标后可删除', () => {
+    const store = emptyStore()
+    const area = store.addArea({ name: '事业', letter: 'W', icon: '', color: '' })
+    const goal = store.addGoal({ name: '目标', areaId: area.id, year: 2026 })
+    expect(() => store.deleteArea(area.id)).toThrow('仍有目标使用该领域')
+    store.deleteGoal(goal.id)
     store.deleteArea(area.id)
-    expect(store.areas.map((item) => item.name)).not.toContain('旅行')
-  })
-
-  it('repairs old backups without areas and preserves unknown area names from KRs', () => {
-    const store = useOkrStore()
-    const backup = store.exportSnapshot()
-    delete (backup as unknown as Record<string, unknown>).areas
-    backup.items = [{ ...backup.items[0], area: '公益' }]
-
-    store.importSnapshot(backup)
-    expect(store.areas.map((item) => item.name)).toEqual([
-      ...DEFAULT_AREAS.map((item) => item.name),
-      '公益'
-    ])
-  })
-
-  it('keeps custom areas after clearing data and uses them in stats and board filters', () => {
-    const store = useOkrStore()
-    const area = store.addArea('公益')
-    store.clearAll()
-    expect(store.areas.map((item) => item.name)).toContain('公益')
-
-    store.addKr({ name: '公益 KR', area: '公益', progress: 40 })
-    expect(store.getDashboard(store.activeYear).areaStats.map((stat) => stat.area)).toContain('公益')
-    expect(store.getBoard(store.activeYear).areas).toContain('公益')
-    expect(area.id).toBeTruthy()
+    expect(store.areas).toHaveLength(0)
   })
 })

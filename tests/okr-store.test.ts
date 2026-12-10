@@ -1,60 +1,50 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { createPinia, setActivePinia } from 'pinia'
-import { useOkrStore } from '@/stores/okr'
-import { buildCycleRule, defaultCycleRule, nextDueDate, parseCycleRule } from '@/utils/cycle'
-import { todayISO } from '@/utils/date'
+import { STORAGE_KEY, useOkrStore } from '@/stores/okr'
+import seedJson from '@/data/seed.json'
 
 beforeEach(() => {
   setActivePinia(createPinia())
 })
 
-describe('OKR store', () => {
-  it('keeps KR and task data related and syncs progress from completed tasks', () => {
+describe('store 初始化', () => {
+  it('无本地数据时载入内置示例，活跃年份取默认年份', () => {
     const store = useOkrStore()
-    store.clearAll()
-    const kr = store.addKr({ name: '测试 KR', year: 2030, area: '事业' })
-    const first = store.addTask({ title: '任务一', krId: kr.id, status: '待开始' })
-    store.addTask({ title: '任务二', krId: kr.id, status: '已完成' })
-
-    expect(store.getBoard(2030).tasks).toHaveLength(2)
-    expect(store.syncKrProgress(kr.id)).toBe(50)
-    expect(store.items.find((item) => item.id === kr.id)?.progress).toBe(50)
-
-    store.deleteTask(first.id)
-    expect(store.getKrTasks(kr.id)).toHaveLength(1)
+    expect(STORAGE_KEY).toBe('workbench:v1')
+    expect(store.areas.map((area) => area.name)).toEqual(seedJson.areas.map((area) => area.name))
+    expect(store.activeYear).toBe(seedJson.defaultYear)
+    expect(store.years).toEqual(seedJson.years)
   })
 
-  it('counts only reviews that contain a result', () => {
+  it('切换年份时自动登记新年份并保持升序', () => {
     const store = useOkrStore()
-    store.clearAll()
-    const kr = store.addKr({ name: '复盘 KR', year: 2031 })
-    store.saveReview({ year: 2031, month: 1, krId: kr.id, goal: '目标', result: '已完成', analysis: '' })
-    store.saveReview({ year: 2031, month: 2, krId: kr.id, goal: '目标', result: '', analysis: '待补充' })
-
-    expect(store.listReviews(2031, kr.id)).toHaveLength(2)
-    expect(store.reviewedCount(2031, kr.id)).toBe(1)
+    store.setActiveYear(2031)
+    expect(store.activeYear).toBe(2031)
+    expect(store.years).toEqual([...seedJson.years, 2031].sort((a, b) => a - b))
   })
 
-  it('refreshes a cyclic task instead of leaving it completed', () => {
+  it('resetToSeed 恢复示例数据，clearAll 清空业务数据但保留领域', () => {
     const store = useOkrStore()
+    const area = store.addArea({ name: '旅行', letter: 'Z', icon: '', color: '' })
     store.clearAll()
-    const rule = { ...defaultCycleRule(), freq: 'daily' as const }
-    const task = store.addTask({ title: '每天喝水', type: '循环任务', cycleRule: buildCycleRule(rule) })
+    expect(store.goals).toHaveLength(0)
+    expect(store.keyResults).toHaveLength(0)
+    expect(store.projects).toHaveLength(0)
+    expect(store.tasks).toHaveLength(0)
+    expect(store.areas.map((item) => item.id)).toContain(area.id)
 
-    store.setTaskStatus(task.id, '已完成')
-    const updated = store.tasks.find((item) => item.id === task.id)
-
-    expect(updated?.status).toBe('待开始')
-    expect(updated?.dueDate).toBe(nextDueDate(parseCycleRule(buildCycleRule(rule)), todayISO()))
-    expect(updated?.lastCompletedAt).toBe(todayISO())
+    store.resetToSeed()
+    expect(store.areas).toHaveLength(seedJson.areas.length)
+    expect(store.tasks).toHaveLength(seedJson.tasks.length)
+    expect(store.activeYear).toBe(seedJson.defaultYear)
   })
 
-  it('rejects invalid backup files and accepts valid ones', () => {
+  it('导出的备份是深拷贝，修改不影响 store', () => {
     const store = useOkrStore()
-    expect(() => store.importSnapshot({ hello: 'world' })).toThrow()
     const backup = store.exportSnapshot()
-    backup.items = []
-    store.importSnapshot(backup)
-    expect(store.items).toHaveLength(0)
+    backup.areas[0].name = '被改掉'
+    backup.tasks.push({ ...backup.tasks[0], id: 'fake' })
+    expect(store.areas[0].name).not.toBe('被改掉')
+    expect(store.tasks.find((task) => task.id === 'fake')).toBeUndefined()
   })
 })

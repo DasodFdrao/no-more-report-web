@@ -9,14 +9,14 @@ const routes: RouteRecordRaw[] = [
     meta: { title: '今日聚焦' }
   },
   {
-    path: '/dashboard',
-    name: 'dashboard',
+    path: '/okr',
+    name: 'okr',
     component: () => import('@/views/DashboardView.vue'),
-    meta: { title: 'OKR 总览' }
+    meta: { title: 'OKR一览' }
   },
   {
-    path: '/tasks',
-    name: 'tasks',
+    path: '/task',
+    name: 'task',
     component: () => import('@/views/TaskBoardView.vue'),
     meta: { title: '任务看板' }
   },
@@ -25,7 +25,8 @@ const routes: RouteRecordRaw[] = [
     name: 'data',
     component: () => import('@/views/DataView.vue'),
     meta: { title: '数据管理' }
-  }
+  },
+  { path: '/:pathMatch(.*)*', redirect: '/focus' }
 ]
 
 export default createRouter({

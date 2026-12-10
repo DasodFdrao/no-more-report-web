@@ -1,0 +1,420 @@
+{
+  "executed_at": "2026-12-22",
+  "script": "tests/manual-case-auto.test.ts",
+  "command": "pnpm test",
+  "summary": {
+    "total": 147,
+    "automated": 101,
+    "passed": 101,
+    "failed": 0,
+    "not_run": 46,
+    "full_suite": "204 passed"
+  },
+  "note": "101 条 🤖 用例由脚本逐条断言，全部通过；每条仅覆盖逻辑内核，视觉呈现仍须人工验收。",
+  "results": {
+    "AREA-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-005": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-009": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-010": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-011": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-012": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "AREA-013": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-005": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-006": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-007": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "GOAL-009": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "KR-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "KR-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "KR-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "KR-006": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "KR-007": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "KR-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "KR-009": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "KR-010": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-005": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-006": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-007": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "PROJ-011": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-005": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-007": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-009": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-010": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-011": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-012": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-013": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-014": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-015": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-017": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-018": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "TASK-020": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-005": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-006": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-007": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-009": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "CYC-010": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "BOARD-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "BOARD-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "BOARD-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "BOARD-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "BOARD-005": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "BOARD-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "FOC-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "FOC-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "FOC-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "FOC-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-005": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-006": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-007": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-009": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-010": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "REV-011": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "OKR-001": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "OKR-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "OKR-004": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "OKR-005": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "OKR-006": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "OKR-007": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "OKR-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "DAT-002": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "DAT-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "DAT-006": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "DAT-008": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "DAT-010": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "DAT-011": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "DAT-012": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "DAT-013": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    },
+    "SEC-003": {
+      "status": "pass",
+      "detail": "✅通过（脚本断言）"
+    }
+  }
+}

@@ -109,6 +109,10 @@ body {
   user-select: none;
 }
 
+.check-item input {
+  pointer-events: none;
+}
+
 .check-item.is-done span {
   text-decoration: line-through;
   color: var(--page-muted);
@@ -158,6 +162,10 @@ body {
 .ui-task-card:hover {
   transform: translateY(-2px);
   box-shadow: 0 12px 28px rgba(43, 31, 43, 0.1);
+}
+
+.ui-task-card.is-clickable {
+  cursor: pointer;
 }
 
 .ui-task-card.is-overdue {

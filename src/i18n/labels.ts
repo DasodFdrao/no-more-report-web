@@ -2,121 +2,90 @@ import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useOkrStore } from '@/stores/okr'
 import { KR_STATUSES, TASK_STATUSES, TASK_TYPES, type CycleRule } from '@/types'
+import { cycleLabel, type CycleLabels } from '@/utils/cycle'
 
-// 内置四个领域仍走翻译；用户自建领域直接用保存的名字显示。
-const AREA_KEYS: Record<string, string> = {
-  事业: 'area.work',
-  健康: 'area.health',
-  育儿: 'area.parenting',
-  生活: 'area.life'
-}
-
-const KR_STATUS_KEYS: Record<string, string> = {
-  未开始: 'krStatus.notStarted',
-  进行中: 'krStatus.inProgress',
-  已完成: 'krStatus.done',
-  已取消: 'krStatus.cancelled'
-}
-
-const TASK_STATUS_KEYS: Record<string, string> = {
-  待开始: 'taskStatus.todo',
-  进行中: 'taskStatus.inProgress',
-  已完成: 'taskStatus.done',
-  已取消: 'taskStatus.cancelled'
-}
-
-const TASK_TYPE_KEYS: Record<string, string> = {
-  专项任务: 'taskType.once',
-  循环任务: 'taskType.recurring'
-}
-
-const TASK_TYPE_BADGE_KEYS: Record<string, string> = {
-  专项任务: 'taskTypeBadge.once',
-  循环任务: 'taskTypeBadge.recurring'
-}
-
-const FREQ_KEYS: Record<string, string> = {
-  daily: 'cycle.daily',
-  weekly: 'cycle.weekly',
-  weekdays: 'cycle.weekdays',
-  monthly: 'cycle.monthly',
-  every_n_days: 'cycle.everyNDays'
+// 状态值是中文枚举，i18n 键为英文，需显式映射，避免出现 status.未开始 这类键名
+export const STATUS_KEYS: Record<string, string> = {
+  未开始: 'status.notStarted',
+  进行中: 'status.inProgress',
+  已完成: 'status.done',
+  已取消: 'status.cancelled'
 }
 
 export function useLabels() {
   const { t } = useI18n()
   const store = useOkrStore()
 
-  const area = (value: string): string => (AREA_KEYS[value] ? t(AREA_KEYS[value]) : value)
-  const krStatus = (value: string): string => t(KR_STATUS_KEYS[value] || 'krStatus.notStarted')
-  const taskStatus = (value: string): string => t(TASK_STATUS_KEYS[value] || 'taskStatus.todo')
-  const taskType = (value: string): string => t(TASK_TYPE_KEYS[value] || 'taskType.once')
-  const taskTypeBadge = (value: string): string => t(TASK_TYPE_BADGE_KEYS[value] || 'taskTypeBadge.once')
+  const status = (value: string): string => {
+    const key = STATUS_KEYS[value]
+    return key ? t(key) : value
+  }
+  const taskType = (value: string): string => t(value === '循环任务' ? 'taskType.recurring' : 'taskType.special')
+  const taskTypeBadge = (value: string): string => t(value === '循环任务' ? 'taskTypeBadge.recurring' : 'taskTypeBadge.special')
   const weekday = (value: number | string): string => t(`weekday.${value}`)
 
-  const findArea = (name: string) => store.areas.find((item) => item.name === name)
-  const areaIcon = (name: string): string => findArea(name)?.icon || 'mdi-format-list-bulleted-square'
-  const areaColor = (name: string): string => findArea(name)?.color || '#64748b'
-  // 卡片样式由 CSS 变量驱动，自定义领域不再依赖写死的 class
-  const areaStyle = (name: string): Record<string, string> => {
-    const color = areaColor(name)
+  const areaById = (id: string) => store.areas.find((item) => item.id === id)
+  const areaIcon = (id: string): string => areaById(id)?.icon || 'mdi-format-list-bulleted-square'
+  const areaColor = (id: string): string => areaById(id)?.color || '#64748b'
+  const areaStyle = (id: string): Record<string, string> => {
+    const color = areaColor(id)
     return { '--area-color': color, '--area-soft': `${color}18` }
   }
 
-  // 存储层用中文枚举值，模板里不直接写这些字面量，统一走判定函数。
   const isRecurring = (type: string): boolean => type === TASK_TYPES[1]
-  const isDone = (status: string): boolean => status === '已完成'
-  const isCancelled = (status: string): boolean => status === '已取消'
-  const isInProgress = (status: string): boolean => status === '进行中'
+  const isDone = (value: string): boolean => value === '已完成'
+  const isCancelled = (value: string): boolean => value === '已取消'
+  const isInProgress = (value: string): boolean => value === '进行中'
 
-  const cycleLabel = (rule: CycleRule): string => {
-    switch (rule.freq) {
-      case 'daily':
-        return t('cycle.daily')
-      case 'weekly':
-        return t('cycle.weekly')
-      case 'weekdays': {
-        const days = rule.weekdays.map((d) => weekday(d)).filter(Boolean).join('/') || t('cycle.specifyDay')
-        return t('cycle.weekdays', { days })
-      }
-      case 'monthly':
-        return t('cycle.monthly', { day: rule.day })
-      case 'every_n_days':
-        return t('cycle.everyNDays', { interval: rule.interval })
-      default:
-        return t('cycle.recurring')
-    }
+  const cycleLabels: CycleLabels = {
+    daily: t('cycle.daily'),
+    weekly: t('cycle.weekly'),
+    weekdays: t('cycle.weekdays'),
+    monthly: t('cycle.monthly'),
+    everyNDays: t('cycle.everyNDays'),
+    weekday,
+    lastDay: t('cycle.lastDay')
   }
+  const ruleLabel = (rule: CycleRule): string => cycleLabel(rule, cycleLabels)
 
-  // 下拉选项：title 为翻译后的文案，value 仍为存储值。
-  const areaItems = computed(() => store.areas.map((item) => ({ value: item.name, title: area(item.name) })))
-  const krStatusItems = KR_STATUSES.map((value) => ({ value, title: krStatus(value) }))
-  const taskStatusItems = TASK_STATUSES.map((value) => ({ value, title: taskStatus(value) }))
+  const areaItems = computed(() => store.areas.map((item) => ({ value: item.id, title: `${item.letter} · ${item.name}` })))
+  const statusItems = KR_STATUSES.map((value) => ({ value, title: status(value) }))
+  const taskStatusItems = TASK_STATUSES.map((value) => ({ value, title: status(value) }))
   const taskTypeItems = TASK_TYPES.map((value) => ({ value, title: taskType(value) }))
-  const freqItems = Object.entries(FREQ_KEYS).map(([value, key]) => ({ value, title: t(key) }))
+  const freqItems = [
+    { value: 'daily', title: t('cycle.daily') },
+    { value: 'weekly', title: t('cycle.weekly') },
+    { value: 'weekdays', title: t('cycle.freqWeekdays') },
+    { value: 'monthly', title: t('cycle.freqMonthly') },
+    { value: 'every_n_days', title: t('cycle.everyNDaysLabel') }
+  ]
   const weekdayItems = [1, 2, 3, 4, 5, 6, 7].map((value) => ({ value, title: t('cycle.weekdayOption', { day: weekday(value) }) }))
+  const monthDayItems = [
+    ...Array.from({ length: 31 }, (_, i) => i + 1).map((value) => ({ value, title: t('cycle.dayOption', { day: value }) })),
+    { value: 0, title: t('cycle.lastDay') }
+  ]
 
   return {
     t,
-    area,
-    areaIcon,
-    areaColor,
-    areaStyle,
-    krStatus,
-    taskStatus,
+    status,
     taskType,
     taskTypeBadge,
     weekday,
+    areaById,
+    areaIcon,
+    areaColor,
+    areaStyle,
     isRecurring,
     isDone,
     isCancelled,
     isInProgress,
-    cycleLabel,
+    ruleLabel,
     areaItems,
-    krStatusItems,
+    statusItems,
     taskStatusItems,
     taskTypeItems,
     freqItems,
-    weekdayItems
+    weekdayItems,
+    monthDayItems
   }
 }
