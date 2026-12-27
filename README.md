@@ -56,6 +56,24 @@ pnpm build       # 类型检查 + 构建，产物在 dist/
 pnpm preview     # 本地预览构建产物
 ```
 
+### 一键启动脚本
+
+`quickstart/` 下提供各平台的快速启动脚本，免记命令：
+
+| 平台 | 脚本 | 运行方式 |
+| --- | --- | --- |
+| macOS | `quickstart/macos/start.command` | Finder 双击，或 `./quickstart/macos/start.command` |
+| Windows | `quickstart/windows/start.bat` | 双击，或 `start.bat` |
+| Linux | `quickstart/linux/start.sh` | `./quickstart/linux/start.sh` |
+
+脚本会自动检查依赖、按需构建、启动服务并打开浏览器，支持以下可选参数：
+
+- `--dev`：启动开发服务器（默认预览生产构建产物）
+- `--no-open`：不自动打开浏览器
+- `--help`：查看用法
+
+所有脚本统一使用 **5173 端口**：浏览器 `localStorage` 按 origin 隔离，端口变动会导致看不到原有数据；服务已在运行时再次执行会直接打开浏览器。根目录的 `start-workbench.command` 是 macOS 脚本的兼容入口，效果相同。
+
 ## 测试与校验
 
 ```bash
@@ -92,6 +110,7 @@ no-more-report-web/
 ├── tests/              # Vitest 测试
 ├── docs/               # 开发约定与测试文档
 ├── openspec/           # OpenSpec 规格与变更记录
+├── quickstart/         # 各平台一键启动脚本
 ├── workbench-agent-import/  # 随附 Skill 与本地导入数据（import-data/ 已忽略）
 ├── index.html
 ├── vite.config.ts
